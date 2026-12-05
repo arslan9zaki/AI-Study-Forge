@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Cover Letter Generator | AI Study Forge</title>
 <meta name="description" content="Generate professional, job-winning cover letters with AI. Multiple styles matching your resume. Export as PDF or Word. Free tool — no signup required.">
-<link rel="canonical" href="https://arslan9zaki.github.io/AI-Study-Forge/tools/cover-letter-generator/">
+<link rel="canonical" href="https://aibiztools.netlify.app/tools/cover-letter-generator/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -866,7 +866,7 @@ Return ONLY the letter text. No explanations, no markdown, no commentary.`;
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                model: 'gemini-2.0-flash',
+                model: 'gemini-3.6-flash',
                 prompt: prompt,
                 systemPrompt: 'You are an expert career coach and cover letter writer. Write polished, personalized cover letters that help candidates stand out. Output only the letter text with no preamble, headers, or commentary.'
             })
