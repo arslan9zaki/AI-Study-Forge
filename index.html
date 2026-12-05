@@ -120,6 +120,13 @@ body::before {
     }
 }
 
+/* Night Mode (toggle) — mirrors the system dark styles for data-theme="dark" */
+  :root[data-theme="dark"] .main-header {
+        background:rgba(10, 15, 31, 0.9);
+        border-bottom:1px solid rgba(255, 255, 255, 0.05);
+        box-shadow:0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
 .logo{
     font-size:var(--font-size-2xl);
     font-weight:var(--font-weight-extrabold);
@@ -146,6 +153,14 @@ body::before {
         background-clip:text;
     }
 }
+
+/* Night Mode (toggle) — mirrors the system dark styles for data-theme="dark" */
+  :root[data-theme="dark"] .logo span {
+        background: linear-gradient(135deg, #F8FAFC 0%, #6366F1 100%);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        background-clip:text;
+    }
 
 .navbar{
     display:flex;
@@ -380,6 +395,12 @@ body::before {
         border:2px solid rgba(99, 102, 241, 0.3);
     }
 }
+
+/* Night Mode (toggle) — mirrors the system dark styles for data-theme="dark" */
+  :root[data-theme="dark"] .secondary-btn {
+        background:rgba(30, 30, 30, 0.8);
+        border:2px solid rgba(99, 102, 241, 0.3);
+    }
 
 .secondary-btn:hover{
     background:rgba(79, 70, 229, 0.1);
@@ -706,6 +727,13 @@ body::before {
         box-shadow:0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
     }
 }
+
+/* Night Mode (toggle) — mirrors the system dark styles for data-theme="dark" */
+  :root[data-theme="dark"] .feature-item {
+        background:rgba(30, 30, 30, 0.9);
+        border:1px solid rgba(255, 255, 255, 0.06);
+        box-shadow:0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
 
 .feature-item:hover{
     transform:translateY(-4px);
