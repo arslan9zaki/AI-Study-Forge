@@ -1002,6 +1002,74 @@ body::before {
     }
 }
 
+/* Night Mode (toggle) — mirrors the system dark styles for data-theme="dark" */
+  :root[data-theme="dark"] body {
+        background: #0f0f0f;
+    }
+  :root[data-theme="dark"] body::before {
+        background: 
+            radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.2), transparent),
+            radial-gradient(ellipse 60% 40% at 80% 50%, rgba(139, 92, 246, 0.15), transparent),
+            radial-gradient(ellipse 60% 40% at 20% 80%, rgba(59, 130, 246, 0.15), transparent);
+    }
+  :root[data-theme="dark"] .navbar {
+        background: rgba(15, 15, 15, 0.9);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+  :root[data-theme="dark"] .card {
+        background: rgba(30, 30, 30, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 
+            0 4px 6px -1px rgba(0, 0, 0, 0.3),
+            0 2px 4px -1px rgba(0, 0, 0, 0.2),
+            0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
+  :root[data-theme="dark"] .card::before {
+        background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.4), transparent);
+    }
+  :root[data-theme="dark"] .input-group input, :root[data-theme="dark"] .input-group textarea, :root[data-theme="dark"] .input-group select {
+        background: rgba(30, 30, 30, 0.8);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--color-text-primary);
+    }
+  :root[data-theme="dark"] .input-group input:focus, :root[data-theme="dark"] .input-group textarea:focus, :root[data-theme="dark"] .input-group select:focus {
+        background: rgba(30, 30, 30, 0.95);
+        border-color: #818cf8;
+        box-shadow: 
+            0 0 0 3px rgba(129, 140, 248, 0.2),
+            0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    }
+  :root[data-theme="dark"] .output-box {
+        background: rgba(30, 30, 30, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 
+            inset 0 1px 2px rgba(0, 0, 0, 0.3),
+            0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
+  :root[data-theme="dark"] .output-box::-webkit-scrollbar-track {
+        background: rgba(255, 255, 255, 0.02);
+    }
+  :root[data-theme="dark"] .output-box::-webkit-scrollbar-thumb {
+        background: rgba(129, 140, 248, 0.4);
+    }
+  :root[data-theme="dark"] .slide-card {
+        background: rgba(30, 30, 30, 0.8);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 
+            0 2px 4px rgba(0, 0, 0, 0.3),
+            0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
+  :root[data-theme="dark"] .mermaid-container {
+        background: rgba(30, 30, 30, 0.8);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 
+            0 2px 4px rgba(0, 0, 0, 0.3),
+            0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    }
+  :root[data-theme="dark"] .footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
 /* ════════════════════════════════════════════
    ENHANCED RESULT STYLES - Visually Stunning Outputs
 ════════════════════════════════════════════════ */
@@ -1009,7 +1077,8 @@ body::before {
 /* ── Base Output Container ── */
 #output {
     border-radius: var(--radius-2xl, 20px);
-    overflow: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 /* ── SHARED: Glassmorphism Header ── */
@@ -2379,9 +2448,23 @@ body::before {
             'Visual Learning': 'RESPOND WITH ONLY RAW JSON. NO EXPLANATION. NO MARKDOWN. NO CODE FENCES. NO BACKTICKS. JUST THE JSON OBJECT ITSELF.\n\nAnalyze this topic for ' + curriculum + ' ' + subject + ': "' + topic + '"\n\nReturn ONLY this JSON for a CONCEPT_MAP:\n{"type":"CONCEPT_MAP","title":"' + topic + '","center":"' + topic + '","branches":[{"label":"Definition","color":"#3B82F6","children":["key term 1","key term 2","key term 3"]},{"label":"Types","color":"#8B5CF6","children":["type 1","type 2","type 3"]},{"label":"Functions","color":"#10B981","children":["function 1","function 2","function 3"]},{"label":"Examples","color":"#F59E0B","children":["example 1","example 2","example 3"]},{"label":"Key Facts","color":"#EF4444","children":["fact 1","fact 2","fact 3"]}]}\n\nFill ALL placeholders with REAL accurate information about ' + topic + ' in ' + subject + '. First character must be { and last must be }.'
         };
 
-        const prompt = prompts[action] || prompts['Get Lecture'];
+        // Per-standard calibration: what actually makes Grade 9 differ from Grade 10, O Level, etc.
+        const LEVEL_GUIDES = {
+            'Grade 9': 'Pakistani Grade 9 (SSC Part I, BISE boards). FOUNDATIONAL level only: introduce every concept from first principles in simple, everyday vocabulary with short clear sentences. Stay strictly inside the Grade 9 syllabus — assume the student has NOT studied Grade 10 or higher material. Favour recall and simple one-step application, easy numericals with small numbers, and simple real-life examples. Define any technical term in plain words the first time you use it.',
+            'Grade 10': 'Pakistani Grade 10 (SSC Part II, BISE boards), board-exam style. Builds on Grade 9: moderate depth, structured short questions, definitions with examples, simple derivations and two-to-three-step numericals. Stay within the Grade 10 syllabus — no college-level extensions. Exam-focused key points in clear headings.',
+            'O Level': 'Cambridge O Level (e.g. 0610 Biology, 0620 Chemistry, 5054 Physics, 0580 Mathematics). Follow the Cambridge O Level syllabus scope and its command words (state, describe, explain, calculate). Use past-paper phrasing, precise scientific terminology and mark allocations like [2] where relevant. Standard O Level depth only — nothing from A Level.',
+            'A Level': 'Cambridge A Level (AS and A2). ADVANCED depth: full derivations, multi-step quantitative problem-solving, synoptic links between topics, analysis and evaluation, using A Level command words (analyse, evaluate, discuss). Assume strong O Level foundations and reach A2 rigour where the topic demands it. Do NOT simplify to O Level standard.',
+            'GCSE': 'UK GCSE (AQA/Edexcel style, grades 9-1). Follow GCSE specification scope and command words (describe, explain, compare, evaluate). Include required-practical context where relevant and GCSE-level mathematics only (no calculus). Accessible language with correct technical terms throughout.',
+            'AP': 'US Advanced Placement (College Board). COLLEGE-LEVEL rigour for high-school students: AP-style phrasing, quantitative reasoning, data and graph interpretation, and the analytical depth of the relevant AP course framework. Assume strong prior coursework.',
+            'University': 'Undergraduate university level. Academic depth with formal terminology: definitions with proofs or full derivations where relevant, critical analysis, edge cases and limitations, and references to standard theory. Assume the reader has completed introductory courses. Do NOT simplify to school level.'
+        };
+        const levelGuide = LEVEL_GUIDES[curriculum] || ('Calibrate depth, vocabulary and difficulty precisely to ' + curriculum + ' standard.');
+        const levelNote = '\n\nLEVEL REQUIREMENTS — follow strictly: ' + levelGuide + ' The same topic produced for a different standard must differ clearly in depth, vocabulary, difficulty, examples and exam style.';
 
-        const systemPrompt = `You are an expert educational AI for AI Study Forge. Generate ${action} content for ${curriculum} level ${subject}. Keep all scientific/technical terms in their standard form. Maintain exam-style formatting and syllabus accuracy. Do not include any explanations about what you are doing — just write the content directly.`;
+        const basePrompt = prompts[action] || prompts['Get Lecture'];
+        const prompt = (action === 'Visual Learning') ? basePrompt : basePrompt + levelNote;
+
+        const systemPrompt = `You are an expert educational AI for AI Study Forge. Generate ${action} content for ${curriculum} level ${subject}. Calibrate STRICTLY to this level profile: ${levelGuide} Keep all scientific/technical terms in their standard form. Maintain exam-style formatting and syllabus accuracy. Do not include any explanations about what you are doing — just write the content directly.`;
 
         const WORKER_URL = "https://ai-study-forge.arslan9zaki.workers.dev";
 
