@@ -5,7 +5,7 @@
 
 (function () {
 
-  var KEY   = 'asf-theme';
+  var KEY   = 'sf_theme';
   var DAY   = 'light';
   var NIGHT = 'dark';
 
