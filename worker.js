@@ -18,7 +18,7 @@
  */
 
 const ALLOWED_ORIGINS = [
-  "https://aibiztools.netlify.app",
+  "https://aibiztools.netlify.app", "https://ai-study-forge.pages.dev",
   "https://arslan9zaki.github.io",
   "http://localhost:3000",
   "http://localhost:5500",
