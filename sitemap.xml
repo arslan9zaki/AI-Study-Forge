@@ -1,85 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Homepage -->
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
-
-  <!-- Blog -->
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/blog/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/studyforge/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://aibiztools.netlify.app/blog/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
-
-  <!-- Tools -->
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/tools/resume-generator/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/resume-generator/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/tools/cover-letter-generator/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/cover-letter-generator/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/tools/content-writer/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/content-writer/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/tools/business-name-generator/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/business-name-generator/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/tools/interview-generator/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/tools/interview-generator/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
-  <!-- Pages -->
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/pages/about.html</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/pages/about.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/pages/contact.html</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/pages/contact.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/pages/privacy.html</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/pages/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
-
   <url>
-    <loc>https://arslan9zaki.github.io/ai-study-forge/pages/terms.html</loc>
-    <lastmod>2026-06-01</lastmod>
+    <loc>https://aibiztools.netlify.app/pages/terms.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
-
 </urlset>
