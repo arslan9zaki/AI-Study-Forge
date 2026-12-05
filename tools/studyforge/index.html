@@ -2161,7 +2161,7 @@ body::before {
         <a href="../../pages/about.html">About</a>
         <a href="../../blog/index.html">Blog</a>
         <a href="../../pages/contact.html">Contact</a>
-        <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Switch theme" title="Switch theme">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme" title="Switch theme">
             <span class="theme-icon" id="themeIcon">🌙</span>
         </button>
     </div>
@@ -3729,14 +3729,6 @@ function renderComparisonTableSVG(data) {
         return svg;
     }
 
-    function toggleTheme() {
-        var current = document.documentElement.getAttribute('data-theme') || 'dark';
-        var next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('sf_theme', next);
-        var icon = document.getElementById('themeIcon');
-        if (icon) icon.textContent = next === 'dark' ? '🌙' : '☀️';
-    }
 
     function toggleMenu() {
         var menu = document.getElementById('mobileMenu');
