@@ -154,42 +154,68 @@ async function callOpenRouter(apiKey, model, prompt, systemPrompt) {
 }
 
 async function handleMedia(request, env, origin) {
-  // GET /media?q=<topic> — real photos & videos for study topics.
-  // Primary: Pixabay (free PIXABAY_API_KEY secret from pixabay.com/api,
-  // photos + videos). Fallback: Openverse (no key needed, photos only).
-  // Keys never reach the browser; results are trimmed to what the page renders.
+  // GET /media?topic=<topic>&subject=<subject> — real photos & videos for study topics.
+  // (The legacy q= parameter still works.) Primary: Pixabay (free PIXABAY_API_KEY
+  // secret). Fallback: Openverse (no key needed, photos only). Pixabay search matches
+  // loosely, so hits whose tags share no keyword with the topic are dropped, and the
+  // topic is searched on its own first — adding the subject floods the results with
+  // generic subject images. Results carry no outbound links: the page shows the
+  // photos inline and clicking them goes nowhere.
   const url = new URL(request.url);
-  const q = (url.searchParams.get("q") || "").trim().slice(0, 100);
-  if (q.length < 3) return jsonError("Missing or too-short query", 400, origin);
+  const legacyQ = (url.searchParams.get("q") || "").trim();
+  const topic = (url.searchParams.get("topic") || legacyQ).trim().slice(0, 100);
+  const subject = (url.searchParams.get("subject") || "").trim().slice(0, 40);
+  if (topic.length < 3) return jsonError("Missing or too-short query", 400, origin);
+
+  const stop = new Set(["the", "and", "for", "with", "from", "introduction", "overview", "basic", "basics", "part", "chapter", "lesson", "study", "notes"]);
+  const keywords = topic.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter(x => x.length >= 4 && !stop.has(x));
+  const onTopic = (haystack) => {
+    if (!keywords.length) return true;
+    const t = (haystack || "").toLowerCase();
+    return keywords.some(k => t.includes(k));
+  };
+  const CATEGORY = { "biology": "science", "chemistry": "science", "physics": "science", "science": "science", "general science": "science", "health": "health", "geography": "places", "computer science": "computer", "business": "business", "business studies": "business" };
+  const category = CATEGORY[subject.toLowerCase()] || "";
+
   try {
     if (env.PIXABAY_API_KEY) {
       const key = env.PIXABAY_API_KEY;
-      const [photosRes, videosRes] = await Promise.all([
-        fetch(`https://pixabay.com/api/?key=${key}&q=${encodeURIComponent(q)}&image_type=photo&per_page=6&safesearch=true`),
-        fetch(`https://pixabay.com/api/videos/?key=${key}&q=${encodeURIComponent(q)}&per_page=3&safesearch=true`)
-      ]);
-      const photosData = photosRes.ok ? await photosRes.json() : {};
-      const videosData = videosRes.ok ? await videosRes.json() : {};
-      const photos = (photosData.hits || []).map(h => ({
-        src: h.largeImageURL || h.webformatURL || "",
-        alt: h.tags || q,
-        link: h.pageURL || ""
-      })).filter(x => x.src);
-      const videos = (videosData.hits || []).map(h => {
-        const v = h.videos || {};
-        const file = v.large || v.medium || v.small || {};
-        return { src: file.url || "", poster: "", link: h.pageURL || "" };
-      }).filter(x => x.src);
+      const catParam = category ? `&category=${category}` : "";
+      const search = async (query) => {
+        const [photosRes, videosRes] = await Promise.all([
+          fetch(`https://pixabay.com/api/?key=${key}&q=${encodeURIComponent(query)}&image_type=photo&per_page=12&safesearch=true${catParam}`),
+          fetch(`https://pixabay.com/api/videos/?key=${key}&q=${encodeURIComponent(query)}&per_page=6&safesearch=true`)
+        ]);
+        const photosData = photosRes.ok ? await photosRes.json() : {};
+        const videosData = videosRes.ok ? await videosRes.json() : {};
+        const photos = (photosData.hits || []).map(h => ({
+          src: h.largeImageURL || h.webformatURL || "",
+          alt: h.tags || topic
+        })).filter(x => x.src && onTopic(x.alt));
+        const videos = (videosData.hits || []).map(h => {
+          const v = h.videos || {};
+          const file = v.large || v.medium || v.small || {};
+          return { src: file.url || "", poster: "", hay: h.tags || "" };
+        }).filter(x => x.src && onTopic(x.hay)).map(x => ({ src: x.src, poster: x.poster }));
+        return { photos, videos };
+      };
+      let { photos, videos } = await search(topic);
+      if (photos.length < 3 && subject) {
+        const more = await search(topic + " " + subject);
+        photos = photos.concat(more.photos.filter(p => !photos.some(x => x.src === p.src)));
+        videos = videos.concat(more.videos.filter(v => !videos.some(x => x.src === v.src)));
+      }
+      photos = photos.slice(0, 6);
+      videos = videos.slice(0, 3);
       if (photos.length || videos.length) return jsonResponse({ photos, videos }, 200, origin);
     }
-    // Keyless fallback: Openverse (Creative Commons images)
-    const ovRes = await fetch(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=6&license_type=all&filter_dead=false`);
+    // Keyless fallback: Openverse (Creative Commons images), same on-topic filter
+    const ovRes = await fetch(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(topic)}&page_size=12&license_type=all&filter_dead=false`);
     const ovData = ovRes.ok ? await ovRes.json() : {};
-    const photos = (ovData.results || []).map(r => ({
-      src: r.url || "",
-      alt: r.title || q,
-      link: r.foreign_landing_url || ""
-    })).filter(x => x.src);
+    const photos = (ovData.results || []).map(r => {
+      const tagNames = (r.tags || []).map(t => t.name || "").join(" ");
+      return { src: r.url || "", alt: r.title || topic, hay: (r.title || "") + " " + tagNames };
+    }).filter(x => x.src && onTopic(x.hay)).map(x => ({ src: x.src, alt: x.alt })).slice(0, 6);
     return jsonResponse({ photos, videos: [] }, 200, origin);
   } catch (e) {
     return jsonError("Media lookup failed", 502, origin);
