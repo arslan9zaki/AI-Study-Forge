@@ -2128,6 +2128,16 @@ body::before {
   }
 }
 
+
+/* ── Media enhancer (illustrations + Pexels) ── */
+.sf-media-panel { margin-top:1rem; display:flex; flex-direction:column; gap:0.75rem; width:100%; }
+.sf-media-heading { font-weight:700; font-size:0.95rem; color:#3730A3; }
+.sf-media-img { width:100%; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.10); }
+.sf-slide-img { width:100%; margin-top:1rem; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.10); }
+.sf-pexels-strip { display:flex; flex-direction:column; gap:0.5rem; }
+.sf-pexels-row { display:flex; gap:0.5rem; flex-wrap:wrap; }
+.sf-pexels-row img { width:160px; height:110px; object-fit:cover; border-radius:10px; }
+.sf-media-video { width:100%; max-height:360px; border-radius:12px; background:#000; }
 </style>
 <base target="_blank">
 <base target="_blank">
@@ -2474,6 +2484,62 @@ body::before {
         });
     }
 
+    /* ── MEDIA ENHANCER: Pollinations illustrations + real media via Worker /media (Pixabay/Openverse) ── */
+    const SF_WORKER = "https://ai-study-forge.arslan9zaki.workers.dev";
+    function sfPollinationsImg(promptText, seed) {
+      const img = document.createElement('img');
+      img.className = 'sf-media-img';
+      img.src = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(promptText) + '?width=1024&height=576&nologo=true&seed=' + (seed || 3);
+      img.alt = promptText;
+      img.loading = 'lazy';
+      img.onerror = function() { img.style.display = 'none'; };
+      return img;
+    }
+    function enhanceWithMedia(action, container, topic, subject) {
+      const withPanel = ['Visual Learning', 'Get Lecture', 'Notes'];
+      if (!withPanel.includes(action)) return;
+      const panel = document.createElement('div');
+      panel.className = 'sf-media-panel';
+      const heading = document.createElement('div');
+      heading.className = 'sf-media-heading';
+      heading.textContent = '\uD83D\uDDBC\uFE0F Topic illustration';
+      panel.appendChild(heading);
+      panel.appendChild(sfPollinationsImg('educational textbook illustration of ' + topic + ' (' + subject + '), clean, colourful, labelled, for students', 11));
+      const strip = document.createElement('div');
+      strip.className = 'sf-pexels-strip';
+      panel.appendChild(strip);
+      container.appendChild(panel);
+      // Real photos/videos proxied by the Worker /media route (strip hides itself if unavailable)
+      fetch(SF_WORKER + '/media?q=' + encodeURIComponent(topic + ' ' + subject))
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (!data || ((!data.photos || !data.photos.length) && (!data.videos || !data.videos.length))) return;
+          const label = document.createElement('div');
+          label.className = 'sf-media-heading';
+          label.textContent = '\uD83D\uDCF7 Real photos & video';
+          strip.appendChild(label);
+          const row = document.createElement('div');
+          row.className = 'sf-pexels-row';
+          (data.photos || []).slice(0, 4).forEach(p => {
+            const a = document.createElement('a');
+            a.href = p.link; a.target = '_blank'; a.rel = 'noopener';
+            const im = document.createElement('img');
+            im.src = p.src; im.alt = p.alt || topic; im.loading = 'lazy';
+            a.appendChild(im); row.appendChild(a);
+          });
+          strip.appendChild(row);
+          if (data.videos && data.videos.length) {
+            const v = document.createElement('video');
+            v.className = 'sf-media-video';
+            v.src = data.videos[0].src;
+            if (data.videos[0].poster) v.poster = data.videos[0].poster;
+            v.controls = true; v.muted = true; v.playsInline = true; v.preload = 'metadata';
+            strip.appendChild(v);
+          }
+        })
+        .catch(() => {});
+    }
+
     function renderResult(action, text, container, topic, subject, curriculum) {
       // Clear container
       container.innerHTML = '';
@@ -2481,6 +2547,8 @@ body::before {
 
       // Sanitize AI output to remove markdown and fix common mistakes
       text = sanitizeAIOutput(text);
+      window.SF_LAST_TOPIC = topic;
+      window.SF_LAST_SUBJECT = subject;
 
       switch(action) {
         case 'Notes':
@@ -2505,10 +2573,12 @@ body::before {
           renderPresentation(text, container);
           break;
         case 'Visual Learning':
-          renderVisualLearning(text, container);
+          renderVisualLearning(text, container, topic);
+          break;
         default:
           container.innerHTML = '<div class="sf-plain-result">' + escapeHtml(text) + '</div>';
       }
+      enhanceWithMedia(action, container, topic, subject);
     }
 
     /* ── AI OUTPUT SANITIZER ── */
@@ -3111,6 +3181,17 @@ function extractVisualJSON(text) {
                 slideCard.appendChild(placeholderDiv);
             }
 
+            // AI illustration for this slide (Pollinations — free, no key needed)
+            const slideImg = document.createElement('img');
+            slideImg.className = 'sf-slide-img';
+            const slideTopic = (window.SF_LAST_TOPIC || '').trim();
+            const imgPrompt = 'educational textbook illustration, ' + (slideTopic ? slideTopic + ': ' : '') + slide.title + ', clean, colourful, labelled, for students';
+            slideImg.src = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(imgPrompt) + '?width=1024&height=576&nologo=true&seed=' + (currentSlideIndex + 7);
+            slideImg.alt = slide.title;
+            slideImg.loading = 'lazy';
+            slideImg.onerror = function() { slideImg.style.display = 'none'; };
+            slideCard.appendChild(slideImg);
+
             // Add collapsible speaker notes section
             if (slide.speakerNotes && slide.speakerNotes.length > 0) {
                 const speakerNotesSection = document.createElement('div');
@@ -3212,8 +3293,9 @@ function extractVisualJSON(text) {
   return null;
 }
 
-function renderVisualLearning(text, outputBox) {
+function renderVisualLearning(text, outputBox, topic) {
   outputBox.innerHTML = "";
+  topic = topic || 'Study Topic';
   
   var data = extractVisualJSON(text);
   var svgHTML = "";
