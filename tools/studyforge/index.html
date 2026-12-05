@@ -2221,9 +2221,6 @@ body::before {
 .sf-pexels-row img { width:160px; height:110px; object-fit:cover; border-radius:10px; }
 .sf-media-video { width:100%; max-height:360px; border-radius:12px; background:#000; }
 </style>
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
 </head>
 <body>
 
@@ -2606,7 +2603,7 @@ body::before {
       panel.appendChild(strip);
       container.appendChild(panel);
       // Real photos/videos proxied by the Worker /media route (strip hides itself if unavailable)
-      fetch(SF_WORKER + '/media?q=' + encodeURIComponent(topic + ' ' + subject))
+      fetch(SF_WORKER + '/media?topic=' + encodeURIComponent(topic) + '&subject=' + encodeURIComponent(subject))
         .then(r => r.ok ? r.json() : null)
         .then(data => {
           if (!data || ((!data.photos || !data.photos.length) && (!data.videos || !data.videos.length))) return;
@@ -2617,11 +2614,10 @@ body::before {
           const row = document.createElement('div');
           row.className = 'sf-pexels-row';
           (data.photos || []).slice(0, 4).forEach(p => {
-            const a = document.createElement('a');
-            a.href = p.link; a.target = '_blank'; a.rel = 'noopener';
             const im = document.createElement('img');
             im.src = p.src; im.alt = p.alt || topic; im.loading = 'lazy';
-            a.appendChild(im); row.appendChild(a);
+            im.onerror = function() { im.style.display = 'none'; };
+            row.appendChild(im);
           });
           strip.appendChild(row);
           if (data.videos && data.videos.length) {
@@ -2632,6 +2628,10 @@ body::before {
             v.controls = true; v.muted = true; v.playsInline = true; v.preload = 'metadata';
             strip.appendChild(v);
           }
+          const credit = document.createElement('div');
+          credit.style.cssText = 'font-size:0.75rem; color:#64748B;';
+          credit.textContent = 'Photos & video: Pixabay';
+          strip.appendChild(credit);
         })
         .catch(() => {});
     }
