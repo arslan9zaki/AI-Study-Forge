@@ -49,7 +49,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     /* Dark Theme - StudyForge AI Branding */
     --color-bg-primary: #0A0F1F;
     --color-bg-secondary: #121A2B;
@@ -91,6 +91,50 @@
     --color-surface-overlay: rgba(0, 0, 0, 0.75);
     --color-surface-backdrop: rgba(15, 23, 42, 0.95);
   }
+}
+
+/* Manual Night Mode — set by the Day/Night toggle (data-theme attribute) */
+:root[data-theme="dark"] {
+    /* Dark Theme - StudyForge AI Branding */
+    --color-bg-primary: #0A0F1F;
+    --color-bg-secondary: #121A2B;
+    --color-bg-tertiary: #1A2234;
+    --color-bg-elevated: #1A2234;
+    
+    --color-text-primary: #F8FAFC;
+    --color-text-secondary: #CBD5E1;
+    --color-text-tertiary: #64748B;
+    --color-text-inverse: #0F172A;
+    
+    --color-primary: #6366F1;
+    --color-primary-hover: #818CF8;
+    --color-primary-light: rgba(99, 102, 241, 0.15);
+    --color-primary-dark: #4F46E5;
+    
+    --color-secondary: #22D3EE;
+    --color-secondary-hover: #06B6D4;
+    
+    --color-accent: #A855F7;
+    --color-accent-hover: #8B5CF6;
+    
+    --color-success: #4ade80;
+    --color-success-bg: rgba(34, 197, 94, 0.12);
+    --color-success-text: #86efac;
+    
+    --color-error: #f87171;
+    --color-error-bg: rgba(239, 68, 68, 0.12);
+    --color-error-text: #fca5a5;
+    
+    --color-warning: #fbbf24;
+    --color-warning-bg: rgba(245, 158, 11, 0.12);
+    --color-warning-text: #fcd34d;
+    
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-light: rgba(255, 255, 255, 0.04);
+    --color-border-dark: rgba(255, 255, 255, 0.12);
+    
+    --color-surface-overlay: rgba(0, 0, 0, 0.75);
+    --color-surface-backdrop: rgba(15, 23, 42, 0.95);
 }
 
 /* ==================== TYPOGRAPHY ==================== */
