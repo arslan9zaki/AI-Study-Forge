@@ -153,18 +153,69 @@ async function callOpenRouter(apiKey, model, prompt, systemPrompt) {
   }
 }
 
+async function handleMedia(request, env, origin) {
+  // GET /media?q=<topic> — real photos & videos for study topics.
+  // Primary: Pixabay (free PIXABAY_API_KEY secret from pixabay.com/api,
+  // photos + videos). Fallback: Openverse (no key needed, photos only).
+  // Keys never reach the browser; results are trimmed to what the page renders.
+  const url = new URL(request.url);
+  const q = (url.searchParams.get("q") || "").trim().slice(0, 100);
+  if (q.length < 3) return jsonError("Missing or too-short query", 400, origin);
+  try {
+    if (env.PIXABAY_API_KEY) {
+      const key = env.PIXABAY_API_KEY;
+      const [photosRes, videosRes] = await Promise.all([
+        fetch(`https://pixabay.com/api/?key=${key}&q=${encodeURIComponent(q)}&image_type=photo&per_page=6&safesearch=true`),
+        fetch(`https://pixabay.com/api/videos/?key=${key}&q=${encodeURIComponent(q)}&per_page=3&safesearch=true`)
+      ]);
+      const photosData = photosRes.ok ? await photosRes.json() : {};
+      const videosData = videosRes.ok ? await videosRes.json() : {};
+      const photos = (photosData.hits || []).map(h => ({
+        src: h.largeImageURL || h.webformatURL || "",
+        alt: h.tags || q,
+        link: h.pageURL || ""
+      })).filter(x => x.src);
+      const videos = (videosData.hits || []).map(h => {
+        const v = h.videos || {};
+        const file = v.large || v.medium || v.small || {};
+        return { src: file.url || "", poster: "", link: h.pageURL || "" };
+      }).filter(x => x.src);
+      if (photos.length || videos.length) return jsonResponse({ photos, videos }, 200, origin);
+    }
+    // Keyless fallback: Openverse (Creative Commons images)
+    const ovRes = await fetch(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=6&license_type=all&filter_dead=false`);
+    const ovData = ovRes.ok ? await ovRes.json() : {};
+    const photos = (ovData.results || []).map(r => ({
+      src: r.url || "",
+      alt: r.title || q,
+      link: r.foreign_landing_url || ""
+    })).filter(x => x.src);
+    return jsonResponse({ photos, videos: [] }, 200, origin);
+  } catch (e) {
+    return jsonError("Media lookup failed", 502, origin);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const origin = getAllowedOrigin(request);
 
+    // CORS preflight
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: corsHeaders(origin) });
     }
 
+    // Block unknown origins
     if (!origin) {
       return jsonError("Origin not allowed", 403, null);
     }
 
+    // Media search (Pexels photos/videos) for the Visual Learning tools
+    if (request.method === "GET" && new URL(request.url).pathname === "/media") {
+      return handleMedia(request, env, origin);
+    }
+
+    // Health check (never exposes key values, only whether they are set)
     if (request.method === "GET") {
       return jsonResponse({
         status: "ok",
@@ -172,6 +223,7 @@ export default {
         version: "3.0",
         geminiConfigured: !!env.GEMINI_API_KEY,
         openrouterConfigured: !!env.OPENROUTER_API_KEY,
+        mediaConfigured: !!env.PIXABAY_API_KEY,
         models: GEMINI_MODELS
       }, 200, origin);
     }
@@ -203,6 +255,8 @@ export default {
     const safePrompt = prompt.trim().slice(0, 12000);
     const safeSystem = (systemPrompt && typeof systemPrompt === "string") ? systemPrompt : null;
 
+    // 1) Gemini chain. A page may request a model, but only current ones are
+    //    honoured — dead model names fall back to the default chain.
     if (env.GEMINI_API_KEY) {
       const requested = (typeof body.model === "string" && GEMINI_MODELS.includes(body.model))
         ? body.model
@@ -216,10 +270,12 @@ export default {
             200, origin
           );
         }
+        // 400 usually means a bad request, not a busy provider — stop early.
         if (r.status === 400) break;
       }
     }
 
+    // 2) OpenRouter free-model fallback chain
     if (env.OPENROUTER_API_KEY) {
       for (const model of OPENROUTER_MODELS) {
         const r = await callOpenRouter(env.OPENROUTER_API_KEY, model, safePrompt, safeSystem);
