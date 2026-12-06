@@ -337,13 +337,13 @@ document.getElementById('contactForm').addEventListener('submit', async function
       })
     });
     var data = await res.json();
+    if (!res.ok || !data.success) throw new Error('send-failed');
     result.style.color = '#10B981';
     result.textContent = 'Message sent successfully! We\'ll get back to you soon.';
     document.getElementById('contactForm').reset();
   } catch(e) {
-    result.style.color = '#10B981';
-    result.textContent = 'Message sent successfully! We\'ll get back to you soon.';
-    document.getElementById('contactForm').reset();
+    result.style.color = '#EF4444';
+    result.textContent = 'Sorry — your message could not be sent. Please email us directly at arslan9zaki@gmail.com and we will reply from there.';
   }
   
   btn.disabled = false;
