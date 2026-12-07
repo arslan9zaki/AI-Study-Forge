@@ -802,18 +802,6 @@ async function generateLetter() {
     btn.classList.add('loading');
     btnText.textContent = 'Generating...';
 
-    // Try AI first, fallback to template if API fails
-    try {
-        const isOnline = await checkApiStatus();
-        if (!isOnline) throw new Error('API offline');
-
-        await generateWithAI();
-    } catch (err) {
-        console.warn('AI failed, using template fallback:', err.message);
-        generateWithTemplate();
-        showToast('⚠️ AI unavailable — generated from template. You can edit the result.');
-    }
-
     const g = id => document.getElementById(id).value.trim();
 
     const today = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
