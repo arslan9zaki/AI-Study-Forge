@@ -1,530 +1,629 @@
 [
- {
-  "id": "states-of-matter-o-level-gcse-complete-guide",
-  "title": "States of Matter: The Complete O Level & GCSE Guide",
-  "excerpt": "The full states of matter guide for O Level and GCSE Chemistry — kinetic particle theory, solids, liquids and gases, changes of state, heating curves, diffusion, gas pressure and the exam traps to avoid.",
-  "category": "Study Guides",
-  "emoji": "🧪",
-  "date": "December 8, 2026",
-  "readTime": "7 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "States of matter is where Chemistry begins, and it appears on almost every O Level and GCSE paper. Everything in the topic comes back to one idea: matter is made of tiny particles, and how those particles move and hold together decides whether something is a solid, a liquid or a gas. This guide covers the whole topic the way the syllabus asks for it — kinetic particle theory, every change of state, heating and cooling curves, diffusion and gas pressure — plus the traps that cost students marks every year."
-   },
-   {
-    "type": "heading",
-    "text": "Kinetic Particle Theory — The One Idea Behind It All"
-   },
-   {
-    "type": "paragraph",
-    "text": "Kinetic particle theory says that all matter is made of tiny particles — atoms or molecules — that are always moving. The particles have kinetic energy, and the hotter the substance, the faster they move. In a solid the particles are packed tightly in a fixed pattern, held by strong forces, and they only vibrate in place. In a liquid the particles are still close together but the forces are weaker, so they can slide past each other and the liquid flows. In a gas the particles are far apart, the forces between them are almost nothing, and they move freely in all directions at high speed. If you can describe the arrangement, the movement and the forces for each state, you can answer most questions in this topic."
-   },
-   {
-    "type": "heading",
-    "text": "Solids, Liquids and Gases Compared"
-   },
-   {
-    "type": "paragraph",
-    "text": "The three states differ in shape, volume and how easily they are compressed, and each difference follows from the particle model. A solid has a fixed shape and a fixed volume because its particles are locked in place, and it cannot be compressed because there is almost no space between the particles. A liquid has a fixed volume but takes the shape of its container, because its particles can flow while staying close together, and it is also very hard to compress. A gas has no fixed shape and no fixed volume: it spreads out to fill its container completely, and it is easy to compress because the particles are far apart with plenty of empty space. Density follows the same pattern — solids and liquids are much denser than gases, because their particles are packed far more closely together."
-   },
-   {
-    "type": "heading",
-    "text": "Changes of State — Melting, Boiling and the Rest"
-   },
-   {
-    "type": "paragraph",
-    "text": "A change of state is a physical change: the substance stays the same, only the arrangement and energy of its particles change. Melting is solid to liquid, freezing is liquid to solid, boiling and evaporation are liquid to gas, condensation is gas to liquid, and sublimation is solid straight to gas — dry ice and iodine are the classic examples. Melting and boiling happen at a fixed temperature for a pure substance, and that temperature is a property of the substance: water melts at 0 degrees Celsius and boils at 100 degrees Celsius at normal pressure. During a change of state the temperature stays constant, even though heating continues, because the energy is used to overcome the forces between particles rather than to raise the temperature."
-   },
-   {
-    "type": "heading",
-    "text": "Heating and Cooling Curves — Reading the Plateaus"
-   },
-   {
-    "type": "paragraph",
-    "text": "A heating curve plots temperature against time while a solid is heated steadily until it becomes a gas, and the cooling curve is the same graph in reverse. The curve rises, then goes flat, then rises again, then goes flat again. The flat parts — the plateaus — are the changes of state: the first plateau is melting, the second is boiling. On a plateau the temperature does not rise because the heat energy is breaking the bonds between particles. The temperature of the plateau tells you the melting point or the boiling point of the substance. A cooling curve shows the same plateaus in reverse, at freezing and condensing. If a curve has no plateau, the substance is not pure — impurities lower the melting point and raise the boiling point, and they make melting happen over a range of temperatures instead of at one sharp point."
-   },
-   {
-    "type": "heading",
-    "text": "Evaporation and Boiling — Not the Same Thing"
-   },
-   {
-    "type": "paragraph",
-    "text": "Students often mix up evaporation and boiling, and examiners love the difference. Boiling happens throughout the liquid at one fixed temperature — the boiling point — and bubbles of gas form inside the liquid. Evaporation happens only at the surface, at any temperature, and it is slower. Evaporation cools the liquid that is left behind, because the fastest-moving particles escape first and take their energy with them — which is why sweat cools your skin and why a puddle dries on a cool day. Evaporation is faster when the temperature is higher, the surface area is larger, and air is moving across the surface, for example on a windy day. Remember the pair: boiling is fast, throughout, at a fixed temperature; evaporation is slow, at the surface, at any temperature."
-   },
-   {
-    "type": "heading",
-    "text": "Diffusion — Particles on the Move"
-   },
-   {
-    "type": "paragraph",
-    "text": "Diffusion is the movement of particles from a region of high concentration to a region of low concentration, until they are evenly spread out. It happens because particles are always moving and colliding. The classic demonstration is a drop of bromine gas spreading through a gas jar, or a drop of ink spreading through water — no stirring needed. Diffusion is fastest in gases, slower in liquids, and does not happen in solids, because the particles in a solid cannot move past each other. It is faster at higher temperatures, because the particles have more kinetic energy, and faster for lighter particles: hydrogen diffuses faster than oxygen because its particles are lighter and move faster at the same temperature. The smell of perfume spreading across a room is diffusion in action."
-   },
-   {
-    "type": "heading",
-    "text": "Gas Pressure — Collisions with the Walls"
-   },
-   {
-    "type": "paragraph",
-    "text": "The pressure of a gas comes from its particles colliding with the walls of the container. Each collision pushes on the wall, and billions of collisions add up to a steady pressure. If you squeeze a gas into a smaller volume, the particles hit the walls more often and the pressure rises. If you heat a gas in a fixed volume, the particles move faster and hit the walls harder and more often, so the pressure rises again. This is why a sealed can must not be heated and why a bicycle tyre feels harder on a hot day. The same idea explains why the pressure falls when the temperature falls. In the exam, always explain pressure in terms of collisions: more collisions, or harder collisions, means more pressure."
-   },
-   {
-    "type": "heading",
-    "text": "Exam Traps to Avoid"
-   },
-   {
-    "type": "paragraph",
-    "text": "Four confusions lose marks year after year. First, melting and boiling points: for a pure substance they are fixed temperatures, and during melting or boiling the temperature stays constant — the graph is flat, not rising. Second, evaporation and boiling: evaporation is at the surface at any temperature, boiling is throughout the liquid at the boiling point. Third, the particles themselves do not change size when a substance is heated — they move faster and spread further apart; the particles do not get bigger. Fourth, diffusion in solids: it effectively does not happen, because the particles only vibrate and cannot move past each other. If you can state each difference in one sentence, the two-mark comparison questions are yours."
-   },
-   {
-    "type": "conclusion",
-    "text": "States of matter is the foundation of the whole Chemistry syllabus — the particle model you learn here explains bonding, rates of reaction, acids, and the gas tests you will meet later. Master the three states, the changes between them, the plateaus on heating curves, diffusion and gas pressure, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on states of matter for your standard — Grade 9, O Level, GCSE or A Level."
-   }
-  ]
- },
- {
-  "id": "cell-structure-organisation-o-level-gcse-guide",
-  "title": "Cell Structure and Organisation: The Complete O Level & GCSE Guide",
-  "excerpt": "The full cell structure guide for O Level and GCSE Biology — animal and plant cells, every organelle's job, levels of organisation, specialised cells, magnification and the exam traps to avoid.",
-  "category": "Study Guides",
-  "emoji": "🔬",
-  "date": "December 8, 2026",
-  "readTime": "6 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "Every living thing on Earth is built from cells, and almost every Biology paper starts there. Cell structure is one of the most examined topics in O Level and GCSE Biology — and one of the easiest places to bank marks, because the questions are predictable: label the parts, state the functions, compare animal and plant cells, and work out a magnification. This guide covers the whole topic the way the syllabus asks for it, plus the traps that cost students marks every year."
-   },
-   {
-    "type": "heading",
-    "text": "What Is a Cell?"
-   },
-   {
-    "type": "paragraph",
-    "text": "A cell is the smallest unit of life. All living organisms are made of cells, and all cells come from pre-existing cells by division — the two ideas at the heart of cell theory. The first cells were seen in 1665, when Robert Hooke looked at a thin slice of cork under a microscope and saw box-like compartments he called cells. Modern microscopes show far more detail, but the exam still starts with the same idea: a cell is a tiny bag of living material with a structure matched to its job."
-   },
-   {
-    "type": "heading",
-    "text": "Animal and Plant Cells — What They Share"
-   },
-   {
-    "type": "paragraph",
-    "text": "Animal and plant cells share five structures, and you must know the function of each. The nucleus controls all the activities of the cell and contains the genetic material (DNA) in chromosomes, which carry the instructions for making proteins. The cytoplasm is the jelly-like substance where most chemical reactions happen. The cell membrane is a partially permeable barrier around the cell that controls what enters and leaves. Mitochondria are the sites of aerobic respiration, releasing energy from glucose for the cell's activities. Ribosomes are tiny structures where protein synthesis takes place. Learn each function as a single clear sentence — that is exactly how the mark scheme awards the mark."
-   },
-   {
-    "type": "heading",
-    "text": "What Plant Cells Have Extra"
-   },
-   {
-    "type": "paragraph",
-    "text": "Plant cells have three structures animal cells do not. The cell wall is a tough outer layer made of cellulose that gives the cell support and strength and is fully permeable — do not confuse it with the cell membrane, which is partially permeable and controls entry and exit. Chloroplasts contain the green pigment chlorophyll and are the site of photosynthesis, where light energy is trapped to make glucose. The large permanent vacuole is filled with cell sap; it pushes the cytoplasm against the cell wall and keeps the cell turgid, which is what holds a young plant upright. A plant cell with no water loses turgor, wilts, and eventually becomes plasmolysed as the cytoplasm pulls away from the wall."
-   },
-   {
-    "type": "heading",
-    "text": "From Cells to Organisms: Levels of Organisation"
-   },
-   {
-    "type": "paragraph",
-    "text": "Cells do not work alone. A group of similar cells working together is a tissue — for example, palisade mesophyll tissue in a leaf, packed with chloroplasts for photosynthesis. Different tissues working together form an organ, such as the leaf itself, which contains mesophyll, epidermis and vein tissues. Organs working together form an organ system, such as the digestive system, and all the systems together make the organism. Learn the order — cell, tissue, organ, organ system, organism — and be ready to give one named example at each level. A favourite exam question asks for the levels in order using the leaf or the human digestive system as the example."
-   },
-   {
-    "type": "heading",
-    "text": "Specialised Cells: Structure Matches Function"
-   },
-   {
-    "type": "paragraph",
-    "text": "A specialised cell is one adapted to carry out a particular function, and every adaptation in the syllabus follows the same logic: structure matches function. Red blood cells are biconcave discs with no nucleus, giving maximum space for haemoglobin to carry oxygen. Root hair cells have a large surface area and no chloroplasts, so they absorb water and mineral ions efficiently from the soil. Palisade mesophyll cells are packed with chloroplasts and sit near the top of the leaf to catch the most light. Sperm cells have a tail for swimming, many mitochondria for energy, and enzymes in the head to digest the egg's outer layer. Ciliated epithelial cells have tiny hairs called cilia that sweep mucus up the airways. Xylem vessels are dead, hollow tubes with lignin-strengthened walls that carry water up the plant. For each one, the exam wants the adaptation and the reason — never just the name of the cell."
-   },
-   {
-    "type": "heading",
-    "text": "Magnification — The Calculation Examiners Love"
-   },
-   {
-    "type": "paragraph",
-    "text": "Magnification is a simple formula, and it appears on nearly every paper: magnification = image size ÷ actual size, with both sizes in the same units. If a drawing of a cell is 40 mm long and the real cell is 0.04 mm long, the magnification is 40 ÷ 0.04 = ×1000. The usual trap is units: 1 mm = 1000 µm, so a cell measuring 0.05 mm is 50 µm. Always convert first, then divide, and always write the magnification as × followed by the number. The same skill appears in reverse — actual size = image size ÷ magnification — so practise both directions before the exam."
-   },
-   {
-    "type": "heading",
-    "text": "Drawing Cells in the Exam"
-   },
-   {
-    "type": "paragraph",
-    "text": "Biological drawings follow strict rules, and marks are lost for breaking them. Draw in pencil with clear, unbroken lines and no shading or colouring. Label with straight label lines that touch the structure and do not cross each other. Draw what you actually see, not what you remember from a textbook, and keep the proportions realistic. Give the drawing a title and state the magnification. The most common error is drawing a plant cell with a cell membrane but no cell wall, or labelling the vacuole in an animal cell — animal cells have only small temporary vacuoles, if any."
-   },
-   {
-    "type": "heading",
-    "text": "Exam Traps to Avoid"
-   },
-   {
-    "type": "paragraph",
-    "text": "Four confusions lose marks year after year. First, the cell wall and the cell membrane: the wall is cellulose, fully permeable, and only in plant cells; the membrane is partially permeable and in all cells. Second, mitochondria and chloroplasts: mitochondria release energy in respiration in all cells, while chloroplasts trap light for photosynthesis in plant cells only. Third, the nucleus controls the cell, but the ribosomes make the proteins — do not swap their jobs. Fourth, the vacuole stores cell sap in plant cells; it is not a storage site for food in animal cells. If you can state each difference in one sentence, the two-mark comparison questions are yours."
-   },
-   {
-    "type": "conclusion",
-    "text": "Cell structure is the foundation of the whole Biology syllabus — respiration happens in the mitochondria, photosynthesis in the chloroplasts, and every specialised cell you meet later is an adaptation of this basic plan. Master the five shared structures, the three plant extras, the levels of organisation and the magnification formula, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on cell structure for your standard — Grade 9, O Level, GCSE or A Level."
-   }
-  ]
- },
- {
-  "category": "Study Guides",
-  "content": [
-   {
-    "text": "Photosynthesis is one of the most examined topics in O Level and GCSE Biology — and one of the most rewarding once it clicks. It is the process by which green plants make their own food, and it sits at the base of almost every food chain on Earth. This guide covers everything the syllabus asks for: the equations, the two stages, the limiting factors, how the leaf is adapted, and how to turn all of it into exam marks.",
-    "type": "intro"
-   },
-   {
-    "text": "What Is Photosynthesis?",
-    "type": "heading"
-   },
-   {
-    "text": "Photosynthesis is the process by which plants use light energy to make glucose from carbon dioxide and water. It takes place in the chloroplasts of plant cells, mostly in the palisade mesophyll cells of the leaf, where the green pigment chlorophyll traps light energy. Oxygen is released as a by-product — the same oxygen we breathe.",
-    "type": "paragraph"
-   },
-   {
-    "text": "The Word and Balanced Equations",
-    "type": "heading"
-   },
-   {
-    "text": "Learn the word equation first, because examiners ask for it directly: carbon dioxide + water → glucose + oxygen, in the presence of light energy and chlorophyll. The balanced chemical equation is 6CO2 + 6H2O → C6H12O6 + 6O2. Notice that six molecules of carbon dioxide and six of water produce one molecule of glucose and six of oxygen — the numbers balance on both sides, which is exactly what the mark scheme checks.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Stage 1: The Light-Dependent Reactions",
-    "type": "heading"
-   },
-   {
-    "text": "The light-dependent stage happens on the thylakoid membranes inside the chloroplast, in stacks called grana. Light energy is absorbed by chlorophyll and used to split water molecules — a process called photolysis. Water splits into hydrogen ions, electrons and oxygen (2H2O → 4H+ + 4e- + O2), and the oxygen diffuses out of the leaf through the stomata. The energy from light is also used to make ATP and reduced NADP (NADPH), two short-lived energy carriers that power the next stage. This stage needs light, which is why photosynthesis stops in the dark.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Stage 2: The Light-Independent Reactions (Calvin Cycle)",
-    "type": "heading"
-   },
-   {
-    "text": "The light-independent stage happens in the stroma, the fluid around the grana, and it does not need light directly — but it depends on the ATP and reduced NADP made in stage 1. Carbon dioxide from the air is fixed into an organic molecule, then reduced using the ATP and NADPH to build glucose. Some of the glucose is used immediately for respiration, some is converted to starch for storage, and some is used to make cellulose for cell walls, proteins and fats. A common exam trap is saying this stage happens in the dark: it can happen in the dark only while ATP and NADPH from the light stage are still available.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Limiting Factors: What Controls the Rate?",
-    "type": "heading"
-   },
-   {
-    "text": "Three factors limit the rate of photosynthesis: light intensity, carbon dioxide concentration and temperature. Increase one factor and the rate rises — but only until another factor becomes limiting, and then the graph plateaus. That plateau is a favourite exam question: the flat part of the curve means a different factor is now limiting. Light intensity follows the inverse square law, so doubling the distance from a lamp cuts the intensity to a quarter. Carbon dioxide is only about 0.04% of the air, so it is often the limiting factor in real life — which is why commercial greenhouses pump in extra CO2. Temperature matters because the enzymes in the Calvin cycle work fastest at an optimum of around 25–35°C; too hot and they denature, and the rate falls sharply.",
-    "type": "paragraph"
-   },
-   {
-    "text": "How the Leaf Is Adapted for Photosynthesis",
-    "type": "heading"
-   },
-   {
-    "text": "Every feature of a leaf is an adaptation. Its large surface area and thin shape catch maximum light, while the palisade mesophyll cells are packed with chloroplasts and sit near the upper surface. Stomata — tiny pores, mostly on the underside — let carbon dioxide in and oxygen out, and the air spaces in the spongy mesophyll let gases diffuse to every cell. Veins carry water in through the xylem and glucose away through the phloem, and the waxy cuticle reduces water loss. In the exam, always link the feature to its function: naming a feature without saying what it does rarely earns the mark.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Investigating the Rate: The Pondweed Experiment",
-    "type": "heading"
-   },
-   {
-    "text": "The classic practical uses pondweed (Elodea) in water, counting the oxygen bubbles released per minute as the rate of photosynthesis. Change the light distance, the temperature or the carbon dioxide concentration (using sodium hydrogencarbonate solution) and the bubble rate changes. The key exam points are the controls: same plant, same time, same water volume, and counting bubbles over a fixed period. Bubbles are an indirect measure, so for a more accurate method, collect the gas in an inverted test tube and measure its volume.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Exam Tips That Score Marks",
-    "type": "heading"
-   },
-   {
-    "text": "First, always write both equations — the word equation and the balanced one — and name where each stage happens: thylakoid membranes for the light-dependent stage, stroma for the light-independent stage. Second, when a question asks why the rate plateaus, say which factor has become limiting and why. Third, remember that oxygen comes from water, not from carbon dioxide — that single fact catches out students every year. Finally, practise with past-paper questions and check your answers against the mark scheme, because photosynthesis questions reward precise wording: 'chlorophyll absorbs light energy' earns the mark, 'the leaf uses sunlight' often does not.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Keep Learning with AI Study Forge",
-    "type": "heading"
-   },
-   {
-    "text": "Want this topic as revision notes, MCQs or a visual diagram? Open the AI Study Forge app and generate Photosynthesis notes, a 10-question MCQ test or a labelled diagram in seconds — free, in English, Simple English or Roman Urdu, and pitched to your exact level, from Grade 9 to A Level.",
-    "type": "paragraph"
-   },
-   {
-    "text": "Photosynthesis is light energy turning carbon dioxide and water into glucose and oxygen — in two stages, inside the chloroplast, limited by light, carbon dioxide and temperature. Master the equations, the two stages, the limiting-factor graphs and the leaf adaptations, and this topic becomes one of the most reliable sources of marks in the whole Biology paper.",
-    "type": "conclusion"
-   }
-  ],
-  "date": "December 7, 2026",
-  "emoji": "🌱",
-  "excerpt": "The full photosynthesis guide for O Level and GCSE Biology — the word and balanced equations, the two stages, limiting factors, leaf adaptations and the exam answers that actually score marks.",
-  "id": "photosynthesis-o-level-gcse-complete-guide",
-  "readTime": "5 min read",
-  "title": "Photosynthesis Explained: The Complete O Level & GCSE Guide"
- },
- {
-  "id": "best-ai-tools-beginners-2026",
-  "title": "Best Free AI Tools for Beginners in 2026",
-  "excerpt": "Discover the most powerful free AI tools that help beginners create content, earn money online and automate their daily work in 2026.",
-  "category": "AI Tools",
-  "emoji": "🤖",
-  "date": "June 1, 2026",
-  "readTime": "5 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "Artificial intelligence has changed the way people work, create and earn online. In 2026, you no longer need expensive software or technical skills to leverage AI. Here are the best free AI tools every beginner should know about."
-   },
-   {
-    "type": "heading",
-    "text": "1. AI Content Writer"
-   },
-   {
-    "type": "paragraph",
-    "text": "Writing content used to take hours. With AI content writers, you can generate blog posts, social media captions, product descriptions and email copy in seconds. Our free AI Content Writer tool lets you choose the content type, enter your topic and keywords, and get professional content instantly."
-   },
-   {
-    "type": "heading",
-    "text": "2. AI Resume Generator"
-   },
-   {
-    "type": "paragraph",
-    "text": "Job hunting is stressful enough without spending hours formatting your resume. AI resume generators take your experience, skills and job role and produce a polished, ATS-friendly resume automatically. This alone can save you hours per application."
-   },
-   {
-    "type": "heading",
-    "text": "3. AI Cover Letter Generator"
-   },
-   {
-    "type": "paragraph",
-    "text": "A great cover letter can be the difference between getting an interview and being ignored. AI cover letter tools personalize your letter for each job, matching your skills to the role requirements and writing in a professional tone."
-   },
-   {
-    "type": "heading",
-    "text": "4. AI Interview Question Generator"
-   },
-   {
-    "type": "paragraph",
-    "text": "Preparation is everything in interviews. AI interview generators create role-specific questions for any experience level, helping you practice before the big day. You get behavioral, technical and situational questions all in one place."
-   },
-   {
-    "type": "heading",
-    "text": "How to Get Started"
-   },
-   {
-    "type": "paragraph",
-    "text": "All the tools mentioned above are available for free on AI Study Forge. No signup required. Just open the tool, fill in your details and click generate. The AI does the rest in seconds."
-   },
-   {
-    "type": "conclusion",
-    "text": "AI tools are no longer just for tech experts. In 2026, anyone with an internet connection can use powerful AI to work smarter, earn more and save time. Start with one tool today and see the difference it makes."
-   }
-  ]
- },
- {
-  "id": "how-to-write-cover-letter-ai",
-  "title": "How to Write a Job-Winning Cover Letter with AI",
-  "excerpt": "Learn how to use AI to craft professional, personalized cover letters that get you interviews faster — with real examples and tips.",
-  "category": "Career",
-  "emoji": "✍️",
-  "date": "May 28, 2026",
-  "readTime": "4 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "A cover letter is your first impression on a potential employer. Most people either skip it or write a generic one. Here is how to use AI to write a cover letter that actually gets you hired."
-   },
-   {
-    "type": "heading",
-    "text": "Why Cover Letters Still Matter"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many job seekers think cover letters are outdated. They are wrong. Studies show that 83% of hiring managers read cover letters and consider them important in the decision-making process. A strong cover letter sets you apart from candidates with the same qualifications."
-   },
-   {
-    "type": "heading",
-    "text": "What to Include in Your Cover Letter"
-   },
-   {
-    "type": "paragraph",
-    "text": "A great cover letter has four parts: a strong opening hook, a paragraph about your relevant experience, a paragraph showing your knowledge of the company, and a confident closing with a call to action. Each section should be specific to the job you are applying for."
-   },
-   {
-    "type": "heading",
-    "text": "Using AI to Write Your Cover Letter"
-   },
-   {
-    "type": "paragraph",
-    "text": "Our AI Cover Letter Generator takes your name, job position, company name, experience and skills and produces a complete, professional cover letter in seconds. You can choose from five tones: Professional, Creative, Formal, Modern or Confident. The AI writes the entire letter for you."
-   },
-   {
-    "type": "heading",
-    "text": "Tips to Customize Your AI Cover Letter"
-   },
-   {
-    "type": "paragraph",
-    "text": "Always review and personalize the AI output. Add a specific detail about the company, mention a recent project or achievement, and adjust the tone to match the company culture. AI gives you a strong foundation — your personal touches make it memorable."
-   },
-   {
-    "type": "conclusion",
-    "text": "Writing cover letters no longer has to be painful. With AI, you can produce a professional, tailored letter in under two minutes. Try our free Cover Letter Generator today and land more interviews."
-   }
-  ]
- },
- {
-  "id": "top-online-earning-methods-ai-2026",
-  "title": "Top Online Earning Methods Using AI in 2026",
-  "excerpt": "Explore proven online income methods including freelancing, AI content creation, affiliate marketing and digital products.",
-  "category": "Earning Online",
-  "emoji": "💰",
-  "date": "May 22, 2026",
-  "readTime": "6 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "Making money online has never been more accessible. AI tools have removed the technical barriers that once blocked beginners. Here are the top methods people are using in 2026 to earn online with AI."
-   },
-   {
-    "type": "heading",
-    "text": "1. AI-Powered Freelancing"
-   },
-   {
-    "type": "paragraph",
-    "text": "Freelancing platforms like Fiverr and Upwork are full of demand for content writing, resume writing, cover letters and social media management. With AI tools, you can deliver high-quality work in a fraction of the time. Many freelancers are earning $500 to $3,000 per month using AI to handle multiple clients simultaneously."
-   },
-   {
-    "type": "heading",
-    "text": "2. AI Blogging"
-   },
-   {
-    "type": "paragraph",
-    "text": "Starting a blog in 2026 is easier than ever. Use AI to generate article ideas, write full blog posts, create meta descriptions and even suggest keywords. Monetize with Google AdSense, affiliate marketing or selling digital products. A blog with consistent AI-generated content can start earning within 3 to 6 months."
-   },
-   {
-    "type": "heading",
-    "text": "3. Selling AI-Generated Digital Products"
-   },
-   {
-    "type": "paragraph",
-    "text": "Digital products like resume templates, cover letter templates, social media caption packs and business name lists can be created with AI and sold on platforms like Etsy, Gumroad or your own website. Low effort to create, passive income once listed."
-   },
-   {
-    "type": "heading",
-    "text": "4. Affiliate Marketing with AI Content"
-   },
-   {
-    "type": "paragraph",
-    "text": "Affiliate marketing involves promoting other companies products and earning a commission. Use AI to write product reviews, comparison articles and recommendation posts. With SEO-optimized AI content, you can rank on Google and earn commissions while you sleep."
-   },
-   {
-    "type": "heading",
-    "text": "5. YouTube Scripts and Automation"
-   },
-   {
-    "type": "paragraph",
-    "text": "Faceless YouTube channels are growing fast. Use AI to write scripts, generate voiceovers with text-to-speech tools and create simple animations or slideshows. Monetize with AdSense and affiliate links in the description."
-   },
-   {
-    "type": "conclusion",
-    "text": "AI has leveled the playing field. You do not need years of experience or a big budget to start earning online. Pick one method, use the free AI tools available on this site, and start building your income today."
-   }
-  ]
- },
- {
-  "id": "how-to-prepare-job-interview-ai",
-  "title": "How to Prepare for Any Job Interview Using AI",
-  "excerpt": "Use AI-generated interview questions to practice for any role, any level and any industry — and walk in with full confidence.",
-  "category": "Interview Prep",
-  "emoji": "🎤",
-  "date": "May 15, 2026",
-  "readTime": "5 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "Job interviews are nerve-wracking. But preparation is the antidote to anxiety. AI interview question generators let you practice with realistic, role-specific questions before the big day. Here is how to use them effectively."
-   },
-   {
-    "type": "heading",
-    "text": "Why Most People Fail Interviews"
-   },
-   {
-    "type": "paragraph",
-    "text": "The most common reason candidates fail interviews is not lack of skill — it is lack of preparation. They have not practiced answering common questions out loud, they do not have structured answers ready, and they get caught off guard by situational or behavioral questions."
-   },
-   {
-    "type": "heading",
-    "text": "Types of Interview Questions You Will Face"
-   },
-   {
-    "type": "paragraph",
-    "text": "Modern interviews use four types of questions. Behavioral questions ask about past experiences. Technical questions test your hard skills. Situational questions present hypothetical scenarios. Cultural fit questions assess whether you match the company values. Our AI Interview Generator covers all four types."
-   },
-   {
-    "type": "heading",
-    "text": "How to Use the AI Interview Generator"
-   },
-   {
-    "type": "paragraph",
-    "text": "Enter your job role, experience level, industry and key skills. Select your question focus — Mixed, Technical, Behavioral or Situational. The AI generates 10 tailored questions in seconds. Each question is tagged by type so you know what kind of answer to prepare."
-   },
-   {
-    "type": "heading",
-    "text": "How to Practice Effectively"
-   },
-   {
-    "type": "paragraph",
-    "text": "Do not just read the questions — answer them out loud. Record yourself on your phone and watch it back. Use the STAR method for behavioral questions: Situation, Task, Action, Result. Practice until your answers feel natural, not memorized."
-   },
-   {
-    "type": "conclusion",
-    "text": "Preparation separates the candidates who get offers from those who do not. Use our free AI Interview Generator to practice with real questions for your exact role and walk into your next interview with full confidence."
-   }
-  ]
- },
- {
-  "id": "build-professional-resume-ai",
-  "title": "How to Build a Professional Resume That Gets Hired",
-  "excerpt": "Step-by-step guide to crafting a modern resume using AI — from formatting to keywords that pass applicant tracking systems.",
-  "category": "Career",
-  "emoji": "📄",
-  "date": "May 10, 2026",
-  "readTime": "5 min read",
-  "content": [
-   {
-    "type": "intro",
-    "text": "Your resume has about 6 seconds to make an impression. Most resumes never even reach a human — they are filtered out by Applicant Tracking Systems first. Here is how to build a resume that passes ATS and impresses hiring managers."
-   },
-   {
-    "type": "heading",
-    "text": "What is an ATS and Why It Matters"
-   },
-   {
-    "type": "paragraph",
-    "text": "An Applicant Tracking System is software used by employers to scan and filter resumes before a human sees them. Over 90% of large companies use ATS. If your resume does not contain the right keywords, it gets rejected automatically — no matter how qualified you are."
-   },
-   {
-    "type": "heading",
-    "text": "Key Elements of a Strong Resume"
-   },
-   {
-    "type": "paragraph",
-    "text": "A professional resume needs a clear header with contact information, a strong summary statement, a work experience section with measurable achievements, a skills section with relevant keywords, and education details. Keep it to one or two pages maximum."
-   },
-   {
-    "type": "heading",
-    "text": "Using AI to Build Your Resume"
-   },
-   {
-    "type": "paragraph",
-    "text": "Our AI Resume Generator takes your personal details, work experience, skills and target job role and produces a complete, professionally formatted resume. The AI includes relevant keywords for your industry, writes strong bullet points for your experience and structures everything in a clean, modern format."
-   },
-   {
-    "type": "heading",
-    "text": "Common Resume Mistakes to Avoid"
-   },
-   {
-    "type": "paragraph",
-    "text": "Avoid generic objective statements, spelling errors, including photos in countries where it is not standard, using tables or graphics that confuse ATS scanners, and listing job duties instead of achievements. Use numbers wherever possible — percentages, revenue figures, team sizes."
-   },
-   {
-    "type": "conclusion",
-    "text": "A great resume is your ticket to the interview. With our free AI Resume Generator, you can build a professional, ATS-optimized resume in minutes. Stop getting rejected before anyone reads your application and start getting callbacks."
-   }
-  ]
- }
+  {
+    "id": "forces-and-motion-o-level-gcse-complete-guide",
+    "title": "Forces and Motion: The Complete O Level & GCSE Guide",
+    "excerpt": "The full forces and motion guide for O Level and GCSE Physics — Newton's three laws, weight and mass, motion graphs, terminal velocity, momentum, stopping distance and the exam traps to avoid.",
+    "category": "Study Guides",
+    "emoji": "🚀",
+    "date": "December 8, 2026",
+    "readTime": "8 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Forces and motion is the foundation of Physics, and it appears on almost every O Level and GCSE paper. Every question in the topic comes back to a small set of ideas: what a force is, how forces change motion, and how to read that motion from a graph. This guide covers the whole topic the way the syllabus asks for it — Newton's three laws, weight and mass, motion graphs, terminal velocity, momentum and stopping distance — plus the traps that cost students marks every year."
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Force?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A force is a push or a pull that can change the motion of an object, change its shape, or both. Forces are measured in newtons, and a force always has a size and a direction — it is a vector quantity. Some forces need contact: friction, air resistance, tension in a rope, the normal reaction from a surface, and upthrust in a liquid. Others act at a distance: gravity, magnetic forces and electrostatic forces. When several forces act on an object, what matters is the resultant force — the single force that has the same effect as all of them added together. If the forces balance, the resultant is zero, and the motion does not change. If they do not balance, the object speeds up, slows down or changes direction."
+      },
+      {
+        "type": "heading",
+        "text": "Newton's First Law — Balanced Forces Mean No Change"
+      },
+      {
+        "type": "paragraph",
+        "text": "Newton's first law says that an object stays at rest or keeps moving at a steady speed in a straight line unless a resultant force acts on it. This is inertia: objects resist changes to their motion. A book on a table stays still because its weight is balanced by the normal reaction from the table. A car cruising at a steady speed on a motorway has its engine force balanced by friction and air resistance — the resultant is zero, so the speed does not change. Students often think a moving object needs a force to keep it moving, but it does not: it needs a force to change its motion, not to maintain it. The moment the forces stop balancing, the motion changes, and that is where the second law takes over."
+      },
+      {
+        "type": "heading",
+        "text": "Newton's Second Law — Force Equals Mass Times Acceleration"
+      },
+      {
+        "type": "paragraph",
+        "text": "Newton's second law links force, mass and acceleration in one equation: force equals mass times acceleration. A bigger resultant force gives a bigger acceleration, and a bigger mass needs a bigger force for the same acceleration — which is why a lorry needs a far larger engine force than a car to speed up at the same rate. If the resultant force is zero, the acceleration is zero, and the object keeps its velocity. If the force acts in the direction of motion, the object speeds up; if it acts against the motion, the object slows down. In the exam, always start by finding the resultant force first, then apply the equation — and remember that mass is measured in kilograms, force in newtons, and acceleration in metres per second squared."
+      },
+      {
+        "type": "heading",
+        "text": "Newton's Third Law — Every Action Has an Equal Reaction"
+      },
+      {
+        "type": "paragraph",
+        "text": "Newton's third law says that when one object exerts a force on another, the second object exerts an equal and opposite force back on the first. These are called action-reaction pairs, and they always act on two different objects. A rocket pushes hot gas downwards, and the gas pushes the rocket upwards. You push down on the ground when you walk, and the ground pushes you forward. A common exam trap is to claim that action and reaction cancel out — they do not, because they act on different objects. The force on the rocket and the force on the gas are equal and opposite, but each object feels only its own force."
+      },
+      {
+        "type": "heading",
+        "text": "Weight and Mass — Not the Same Thing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mass and weight are different quantities, and examiners test the difference every year. Mass is the amount of matter in an object, measured in kilograms, and it is the same everywhere — on the Moon, in space, anywhere. Weight is the force of gravity acting on that mass, measured in newtons, and it depends on where you are. Weight equals mass times the gravitational field strength, which is about 10 newtons per kilogram on Earth but only about 1.6 on the Moon. So a 60 kilogram astronaut has a mass of 60 kilograms everywhere, but weighs about 600 newtons on Earth and only about 100 newtons on the Moon. Mass is measured with a balance, weight with a spring balance or force meter."
+      },
+      {
+        "type": "heading",
+        "text": "Motion Graphs — Reading Distance-Time and Speed-Time"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two graphs carry almost the whole topic. On a distance-time graph, the gradient is the speed: a straight line means steady speed, a steeper line means a faster speed, and a flat horizontal line means the object is stationary. A curve means the speed is changing. On a speed-time graph, the gradient is the acceleration: a straight sloping line means steady acceleration, a flat line means steady speed, and a line sloping down means deceleration. The area under a speed-time graph is the distance travelled — for a triangle that is half the base times the height, and for a rectangle it is length times width. Speed is distance divided by time, velocity is speed in a given direction, and acceleration is the change in velocity divided by the time taken. Learn to read both graphs and half the calculation questions answer themselves."
+      },
+      {
+        "type": "heading",
+        "text": "Terminal Velocity — Why Falling Objects Stop Speeding Up"
+      },
+      {
+        "type": "paragraph",
+        "text": "When an object falls, gravity pulls it down and air resistance pushes up against its motion. At first the air resistance is small, so the resultant force is large and the object accelerates quickly. As it speeds up, the air resistance grows, the resultant force shrinks, and the acceleration falls. Eventually the air resistance equals the weight, the resultant force is zero, and the object falls at a constant speed — its terminal velocity. A skydiver reaches terminal velocity at about 50 metres per second in a spread-out position, then opens a parachute: the air resistance suddenly becomes much larger than the weight, so the skydiver slows down until a new, much lower terminal velocity is reached. The same idea explains why a feather falls slowly and a stone falls fast — the feather reaches its low terminal velocity almost immediately."
+      },
+      {
+        "type": "heading",
+        "text": "Momentum and Car Safety"
+      },
+      {
+        "type": "paragraph",
+        "text": "Momentum is mass times velocity, and the total momentum of a closed system stays the same unless an outside force acts — this is the conservation of momentum. When two objects collide, momentum is transferred between them, but the total does not change. That is why a gun recoils when it fires a bullet: the bullet gains momentum forwards, and the gun gains the same momentum backwards. The force in a collision depends on how quickly the momentum changes, which is why car safety features work the way they do: seat belts, airbags and crumple zones all increase the time over which a passenger slows down, so the force on the passenger is smaller. A crash at the same speed hurts far less when the stopping time is longer — it is the same momentum change spread over more time."
+      },
+      {
+        "type": "heading",
+        "text": "Stopping Distance — Thinking Plus Braking"
+      },
+      {
+        "type": "paragraph",
+        "text": "The stopping distance of a vehicle is the thinking distance plus the braking distance. Thinking distance is how far the car travels while the driver reacts, and it grows with speed and with anything that slows reactions — tiredness, alcohol, drugs or a mobile phone. Braking distance is how far the car travels while the brakes are applied, and it grows with the square of the speed: doubling the speed makes the braking distance four times longer, not twice. Worn tyres, worn brakes, a wet or icy road and a heavy load all increase the braking distance. In the exam, state both parts and their factors separately — a question about thinking distance wants driver factors, and a question about braking distance wants speed, road and vehicle factors."
+      },
+      {
+        "type": "heading",
+        "text": "Exam Traps to Avoid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Five confusions lose marks year after year. First, mass and weight: mass is in kilograms and never changes, weight is a force in newtons and depends on gravity. Second, steady speed means the forces are balanced, not that there are no forces at all — a car at a steady 30 metres per second still has an engine force, it is just equal to the resistance. Third, on a distance-time graph the gradient is speed, but on a speed-time graph the gradient is acceleration and the area is distance — do not mix them up. Fourth, doubling the speed doubles the thinking distance but quadruples the braking distance. Fifth, action-reaction pairs act on different objects, so they never cancel each other out. If you can state each difference in one sentence, the two-mark comparison questions are yours."
+      },
+      {
+        "type": "conclusion",
+        "text": "Forces and motion is the gateway to the rest of Physics — the same ideas about resultant forces, graphs and momentum come back in energy, electricity and waves. Master Newton's three laws, the difference between mass and weight, both motion graphs, terminal velocity and stopping distance, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on forces and motion for your standard — Grade 9, O Level, GCSE or A Level."
+      }
+    ]
+  },
+  {
+    "id": "states-of-matter-o-level-gcse-complete-guide",
+    "title": "States of Matter: The Complete O Level & GCSE Guide",
+    "excerpt": "The full states of matter guide for O Level and GCSE Chemistry — kinetic particle theory, solids, liquids and gases, changes of state, heating curves, diffusion, gas pressure and the exam traps to avoid.",
+    "category": "Study Guides",
+    "emoji": "🧪",
+    "date": "December 8, 2026",
+    "readTime": "7 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "States of matter is where Chemistry begins, and it appears on almost every O Level and GCSE paper. Everything in the topic comes back to one idea: matter is made of tiny particles, and how those particles move and hold together decides whether something is a solid, a liquid or a gas. This guide covers the whole topic the way the syllabus asks for it — kinetic particle theory, every change of state, heating and cooling curves, diffusion and gas pressure — plus the traps that cost students marks every year."
+      },
+      {
+        "type": "heading",
+        "text": "Kinetic Particle Theory — The One Idea Behind It All"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kinetic particle theory says that all matter is made of tiny particles — atoms or molecules — that are always moving. The particles have kinetic energy, and the hotter the substance, the faster they move. In a solid the particles are packed tightly in a fixed pattern, held by strong forces, and they only vibrate in place. In a liquid the particles are still close together but the forces are weaker, so they can slide past each other and the liquid flows. In a gas the particles are far apart, the forces between them are almost nothing, and they move freely in all directions at high speed. If you can describe the arrangement, the movement and the forces for each state, you can answer most questions in this topic."
+      },
+      {
+        "type": "heading",
+        "text": "Solids, Liquids and Gases Compared"
+      },
+      {
+        "type": "paragraph",
+        "text": "The three states differ in shape, volume and how easily they are compressed, and each difference follows from the particle model. A solid has a fixed shape and a fixed volume because its particles are locked in place, and it cannot be compressed because there is almost no space between the particles. A liquid has a fixed volume but takes the shape of its container, because its particles can flow while staying close together, and it is also very hard to compress. A gas has no fixed shape and no fixed volume: it spreads out to fill its container completely, and it is easy to compress because the particles are far apart with plenty of empty space. Density follows the same pattern — solids and liquids are much denser than gases, because their particles are packed far more closely together."
+      },
+      {
+        "type": "heading",
+        "text": "Changes of State — Melting, Boiling and the Rest"
+      },
+      {
+        "type": "paragraph",
+        "text": "A change of state is a physical change: the substance stays the same, only the arrangement and energy of its particles change. Melting is solid to liquid, freezing is liquid to solid, boiling and evaporation are liquid to gas, condensation is gas to liquid, and sublimation is solid straight to gas — dry ice and iodine are the classic examples. Melting and boiling happen at a fixed temperature for a pure substance, and that temperature is a property of the substance: water melts at 0 degrees Celsius and boils at 100 degrees Celsius at normal pressure. During a change of state the temperature stays constant, even though heating continues, because the energy is used to overcome the forces between particles rather than to raise the temperature."
+      },
+      {
+        "type": "heading",
+        "text": "Heating and Cooling Curves — Reading the Plateaus"
+      },
+      {
+        "type": "paragraph",
+        "text": "A heating curve plots temperature against time while a solid is heated steadily until it becomes a gas, and the cooling curve is the same graph in reverse. The curve rises, then goes flat, then rises again, then goes flat again. The flat parts — the plateaus — are the changes of state: the first plateau is melting, the second is boiling. On a plateau the temperature does not rise because the heat energy is breaking the bonds between particles. The temperature of the plateau tells you the melting point or the boiling point of the substance. A cooling curve shows the same plateaus in reverse, at freezing and condensing. If a curve has no plateau, the substance is not pure — impurities lower the melting point and raise the boiling point, and they make melting happen over a range of temperatures instead of at one sharp point."
+      },
+      {
+        "type": "heading",
+        "text": "Evaporation and Boiling — Not the Same Thing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Students often mix up evaporation and boiling, and examiners love the difference. Boiling happens throughout the liquid at one fixed temperature — the boiling point — and bubbles of gas form inside the liquid. Evaporation happens only at the surface, at any temperature, and it is slower. Evaporation cools the liquid that is left behind, because the fastest-moving particles escape first and take their energy with them — which is why sweat cools your skin and why a puddle dries on a cool day. Evaporation is faster when the temperature is higher, the surface area is larger, and air is moving across the surface, for example on a windy day. Remember the pair: boiling is fast, throughout, at a fixed temperature; evaporation is slow, at the surface, at any temperature."
+      },
+      {
+        "type": "heading",
+        "text": "Diffusion — Particles on the Move"
+      },
+      {
+        "type": "paragraph",
+        "text": "Diffusion is the movement of particles from a region of high concentration to a region of low concentration, until they are evenly spread out. It happens because particles are always moving and colliding. The classic demonstration is a drop of bromine gas spreading through a gas jar, or a drop of ink spreading through water — no stirring needed. Diffusion is fastest in gases, slower in liquids, and does not happen in solids, because the particles in a solid cannot move past each other. It is faster at higher temperatures, because the particles have more kinetic energy, and faster for lighter particles: hydrogen diffuses faster than oxygen because its particles are lighter and move faster at the same temperature. The smell of perfume spreading across a room is diffusion in action."
+      },
+      {
+        "type": "heading",
+        "text": "Gas Pressure — Collisions with the Walls"
+      },
+      {
+        "type": "paragraph",
+        "text": "The pressure of a gas comes from its particles colliding with the walls of the container. Each collision pushes on the wall, and billions of collisions add up to a steady pressure. If you squeeze a gas into a smaller volume, the particles hit the walls more often and the pressure rises. If you heat a gas in a fixed volume, the particles move faster and hit the walls harder and more often, so the pressure rises again. This is why a sealed can must not be heated and why a bicycle tyre feels harder on a hot day. The same idea explains why the pressure falls when the temperature falls. In the exam, always explain pressure in terms of collisions: more collisions, or harder collisions, means more pressure."
+      },
+      {
+        "type": "heading",
+        "text": "Exam Traps to Avoid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Four confusions lose marks year after year. First, melting and boiling points: for a pure substance they are fixed temperatures, and during melting or boiling the temperature stays constant — the graph is flat, not rising. Second, evaporation and boiling: evaporation is at the surface at any temperature, boiling is throughout the liquid at the boiling point. Third, the particles themselves do not change size when a substance is heated — they move faster and spread further apart; the particles do not get bigger. Fourth, diffusion in solids: it effectively does not happen, because the particles only vibrate and cannot move past each other. If you can state each difference in one sentence, the two-mark comparison questions are yours."
+      },
+      {
+        "type": "conclusion",
+        "text": "States of matter is the foundation of the whole Chemistry syllabus — the particle model you learn here explains bonding, rates of reaction, acids, and the gas tests you will meet later. Master the three states, the changes between them, the plateaus on heating curves, diffusion and gas pressure, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on states of matter for your standard — Grade 9, O Level, GCSE or A Level."
+      }
+    ]
+  },
+  {
+    "id": "cell-structure-organisation-o-level-gcse-guide",
+    "title": "Cell Structure and Organisation: The Complete O Level & GCSE Guide",
+    "excerpt": "The full cell structure guide for O Level and GCSE Biology — animal and plant cells, every organelle's job, levels of organisation, specialised cells, magnification and the exam traps to avoid.",
+    "category": "Study Guides",
+    "emoji": "🔬",
+    "date": "December 8, 2026",
+    "readTime": "6 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every living thing on Earth is built from cells, and almost every Biology paper starts there. Cell structure is one of the most examined topics in O Level and GCSE Biology — and one of the easiest places to bank marks, because the questions are predictable: label the parts, state the functions, compare animal and plant cells, and work out a magnification. This guide covers the whole topic the way the syllabus asks for it, plus the traps that cost students marks every year."
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Cell?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A cell is the smallest unit of life. All living organisms are made of cells, and all cells come from pre-existing cells by division — the two ideas at the heart of cell theory. The first cells were seen in 1665, when Robert Hooke looked at a thin slice of cork under a microscope and saw box-like compartments he called cells. Modern microscopes show far more detail, but the exam still starts with the same idea: a cell is a tiny bag of living material with a structure matched to its job."
+      },
+      {
+        "type": "heading",
+        "text": "Animal and Plant Cells — What They Share"
+      },
+      {
+        "type": "paragraph",
+        "text": "Animal and plant cells share five structures, and you must know the function of each. The nucleus controls all the activities of the cell and contains the genetic material (DNA) in chromosomes, which carry the instructions for making proteins. The cytoplasm is the jelly-like substance where most chemical reactions happen. The cell membrane is a partially permeable barrier around the cell that controls what enters and leaves. Mitochondria are the sites of aerobic respiration, releasing energy from glucose for the cell's activities. Ribosomes are tiny structures where protein synthesis takes place. Learn each function as a single clear sentence — that is exactly how the mark scheme awards the mark."
+      },
+      {
+        "type": "heading",
+        "text": "What Plant Cells Have Extra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Plant cells have three structures animal cells do not. The cell wall is a tough outer layer made of cellulose that gives the cell support and strength and is fully permeable — do not confuse it with the cell membrane, which is partially permeable and controls entry and exit. Chloroplasts contain the green pigment chlorophyll and are the site of photosynthesis, where light energy is trapped to make glucose. The large permanent vacuole is filled with cell sap; it pushes the cytoplasm against the cell wall and keeps the cell turgid, which is what holds a young plant upright. A plant cell with no water loses turgor, wilts, and eventually becomes plasmolysed as the cytoplasm pulls away from the wall."
+      },
+      {
+        "type": "heading",
+        "text": "From Cells to Organisms: Levels of Organisation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cells do not work alone. A group of similar cells working together is a tissue — for example, palisade mesophyll tissue in a leaf, packed with chloroplasts for photosynthesis. Different tissues working together form an organ, such as the leaf itself, which contains mesophyll, epidermis and vein tissues. Organs working together form an organ system, such as the digestive system, and all the systems together make the organism. Learn the order — cell, tissue, organ, organ system, organism — and be ready to give one named example at each level. A favourite exam question asks for the levels in order using the leaf or the human digestive system as the example."
+      },
+      {
+        "type": "heading",
+        "text": "Specialised Cells: Structure Matches Function"
+      },
+      {
+        "type": "paragraph",
+        "text": "A specialised cell is one adapted to carry out a particular function, and every adaptation in the syllabus follows the same logic: structure matches function. Red blood cells are biconcave discs with no nucleus, giving maximum space for haemoglobin to carry oxygen. Root hair cells have a large surface area and no chloroplasts, so they absorb water and mineral ions efficiently from the soil. Palisade mesophyll cells are packed with chloroplasts and sit near the top of the leaf to catch the most light. Sperm cells have a tail for swimming, many mitochondria for energy, and enzymes in the head to digest the egg's outer layer. Ciliated epithelial cells have tiny hairs called cilia that sweep mucus up the airways. Xylem vessels are dead, hollow tubes with lignin-strengthened walls that carry water up the plant. For each one, the exam wants the adaptation and the reason — never just the name of the cell."
+      },
+      {
+        "type": "heading",
+        "text": "Magnification — The Calculation Examiners Love"
+      },
+      {
+        "type": "paragraph",
+        "text": "Magnification is a simple formula, and it appears on nearly every paper: magnification = image size ÷ actual size, with both sizes in the same units. If a drawing of a cell is 40 mm long and the real cell is 0.04 mm long, the magnification is 40 ÷ 0.04 = ×1000. The usual trap is units: 1 mm = 1000 µm, so a cell measuring 0.05 mm is 50 µm. Always convert first, then divide, and always write the magnification as × followed by the number. The same skill appears in reverse — actual size = image size ÷ magnification — so practise both directions before the exam."
+      },
+      {
+        "type": "heading",
+        "text": "Drawing Cells in the Exam"
+      },
+      {
+        "type": "paragraph",
+        "text": "Biological drawings follow strict rules, and marks are lost for breaking them. Draw in pencil with clear, unbroken lines and no shading or colouring. Label with straight label lines that touch the structure and do not cross each other. Draw what you actually see, not what you remember from a textbook, and keep the proportions realistic. Give the drawing a title and state the magnification. The most common error is drawing a plant cell with a cell membrane but no cell wall, or labelling the vacuole in an animal cell — animal cells have only small temporary vacuoles, if any."
+      },
+      {
+        "type": "heading",
+        "text": "Exam Traps to Avoid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Four confusions lose marks year after year. First, the cell wall and the cell membrane: the wall is cellulose, fully permeable, and only in plant cells; the membrane is partially permeable and in all cells. Second, mitochondria and chloroplasts: mitochondria release energy in respiration in all cells, while chloroplasts trap light for photosynthesis in plant cells only. Third, the nucleus controls the cell, but the ribosomes make the proteins — do not swap their jobs. Fourth, the vacuole stores cell sap in plant cells; it is not a storage site for food in animal cells. If you can state each difference in one sentence, the two-mark comparison questions are yours."
+      },
+      {
+        "type": "conclusion",
+        "text": "Cell structure is the foundation of the whole Biology syllabus — respiration happens in the mitochondria, photosynthesis in the chloroplasts, and every specialised cell you meet later is an adaptation of this basic plan. Master the five shared structures, the three plant extras, the levels of organisation and the magnification formula, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on cell structure for your standard — Grade 9, O Level, GCSE or A Level."
+      }
+    ]
+  },
+  {
+    "category": "Study Guides",
+    "content": [
+      {
+        "text": "Photosynthesis is one of the most examined topics in O Level and GCSE Biology — and one of the most rewarding once it clicks. It is the process by which green plants make their own food, and it sits at the base of almost every food chain on Earth. This guide covers everything the syllabus asks for: the equations, the two stages, the limiting factors, how the leaf is adapted, and how to turn all of it into exam marks.",
+        "type": "intro"
+      },
+      {
+        "text": "What Is Photosynthesis?",
+        "type": "heading"
+      },
+      {
+        "text": "Photosynthesis is the process by which plants use light energy to make glucose from carbon dioxide and water. It takes place in the chloroplasts of plant cells, mostly in the palisade mesophyll cells of the leaf, where the green pigment chlorophyll traps light energy. Oxygen is released as a by-product — the same oxygen we breathe.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The Word and Balanced Equations",
+        "type": "heading"
+      },
+      {
+        "text": "Learn the word equation first, because examiners ask for it directly: carbon dioxide + water → glucose + oxygen, in the presence of light energy and chlorophyll. The balanced chemical equation is 6CO2 + 6H2O → C6H12O6 + 6O2. Notice that six molecules of carbon dioxide and six of water produce one molecule of glucose and six of oxygen — the numbers balance on both sides, which is exactly what the mark scheme checks.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Stage 1: The Light-Dependent Reactions",
+        "type": "heading"
+      },
+      {
+        "text": "The light-dependent stage happens on the thylakoid membranes inside the chloroplast, in stacks called grana. Light energy is absorbed by chlorophyll and used to split water molecules — a process called photolysis. Water splits into hydrogen ions, electrons and oxygen (2H2O → 4H+ + 4e- + O2), and the oxygen diffuses out of the leaf through the stomata. The energy from light is also used to make ATP and reduced NADP (NADPH), two short-lived energy carriers that power the next stage. This stage needs light, which is why photosynthesis stops in the dark.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Stage 2: The Light-Independent Reactions (Calvin Cycle)",
+        "type": "heading"
+      },
+      {
+        "text": "The light-independent stage happens in the stroma, the fluid around the grana, and it does not need light directly — but it depends on the ATP and reduced NADP made in stage 1. Carbon dioxide from the air is fixed into an organic molecule, then reduced using the ATP and NADPH to build glucose. Some of the glucose is used immediately for respiration, some is converted to starch for storage, and some is used to make cellulose for cell walls, proteins and fats. A common exam trap is saying this stage happens in the dark: it can happen in the dark only while ATP and NADPH from the light stage are still available.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Limiting Factors: What Controls the Rate?",
+        "type": "heading"
+      },
+      {
+        "text": "Three factors limit the rate of photosynthesis: light intensity, carbon dioxide concentration and temperature. Increase one factor and the rate rises — but only until another factor becomes limiting, and then the graph plateaus. That plateau is a favourite exam question: the flat part of the curve means a different factor is now limiting. Light intensity follows the inverse square law, so doubling the distance from a lamp cuts the intensity to a quarter. Carbon dioxide is only about 0.04% of the air, so it is often the limiting factor in real life — which is why commercial greenhouses pump in extra CO2. Temperature matters because the enzymes in the Calvin cycle work fastest at an optimum of around 25–35°C; too hot and they denature, and the rate falls sharply.",
+        "type": "paragraph"
+      },
+      {
+        "text": "How the Leaf Is Adapted for Photosynthesis",
+        "type": "heading"
+      },
+      {
+        "text": "Every feature of a leaf is an adaptation. Its large surface area and thin shape catch maximum light, while the palisade mesophyll cells are packed with chloroplasts and sit near the upper surface. Stomata — tiny pores, mostly on the underside — let carbon dioxide in and oxygen out, and the air spaces in the spongy mesophyll let gases diffuse to every cell. Veins carry water in through the xylem and glucose away through the phloem, and the waxy cuticle reduces water loss. In the exam, always link the feature to its function: naming a feature without saying what it does rarely earns the mark.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Investigating the Rate: The Pondweed Experiment",
+        "type": "heading"
+      },
+      {
+        "text": "The classic practical uses pondweed (Elodea) in water, counting the oxygen bubbles released per minute as the rate of photosynthesis. Change the light distance, the temperature or the carbon dioxide concentration (using sodium hydrogencarbonate solution) and the bubble rate changes. The key exam points are the controls: same plant, same time, same water volume, and counting bubbles over a fixed period. Bubbles are an indirect measure, so for a more accurate method, collect the gas in an inverted test tube and measure its volume.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Exam Tips That Score Marks",
+        "type": "heading"
+      },
+      {
+        "text": "First, always write both equations — the word equation and the balanced one — and name where each stage happens: thylakoid membranes for the light-dependent stage, stroma for the light-independent stage. Second, when a question asks why the rate plateaus, say which factor has become limiting and why. Third, remember that oxygen comes from water, not from carbon dioxide — that single fact catches out students every year. Finally, practise with past-paper questions and check your answers against the mark scheme, because photosynthesis questions reward precise wording: 'chlorophyll absorbs light energy' earns the mark, 'the leaf uses sunlight' often does not.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Keep Learning with AI Study Forge",
+        "type": "heading"
+      },
+      {
+        "text": "Want this topic as revision notes, MCQs or a visual diagram? Open the AI Study Forge app and generate Photosynthesis notes, a 10-question MCQ test or a labelled diagram in seconds — free, in English, Simple English or Roman Urdu, and pitched to your exact level, from Grade 9 to A Level.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Photosynthesis is light energy turning carbon dioxide and water into glucose and oxygen — in two stages, inside the chloroplast, limited by light, carbon dioxide and temperature. Master the equations, the two stages, the limiting-factor graphs and the leaf adaptations, and this topic becomes one of the most reliable sources of marks in the whole Biology paper.",
+        "type": "conclusion"
+      }
+    ],
+    "date": "December 7, 2026",
+    "emoji": "🌱",
+    "excerpt": "The full photosynthesis guide for O Level and GCSE Biology — the word and balanced equations, the two stages, limiting factors, leaf adaptations and the exam answers that actually score marks.",
+    "id": "photosynthesis-o-level-gcse-complete-guide",
+    "readTime": "5 min read",
+    "title": "Photosynthesis Explained: The Complete O Level & GCSE Guide"
+  },
+  {
+    "id": "best-ai-tools-beginners-2026",
+    "title": "Best Free AI Tools for Beginners in 2026",
+    "excerpt": "Discover the most powerful free AI tools that help beginners create content, earn money online and automate their daily work in 2026.",
+    "category": "AI Tools",
+    "emoji": "🤖",
+    "date": "June 1, 2026",
+    "readTime": "5 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Artificial intelligence has changed the way people work, create and earn online. In 2026, you no longer need expensive software or technical skills to leverage AI. Here are the best free AI tools every beginner should know about."
+      },
+      {
+        "type": "heading",
+        "text": "1. AI Content Writer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Writing content used to take hours. With AI content writers, you can generate blog posts, social media captions, product descriptions and email copy in seconds. Our free AI Content Writer tool lets you choose the content type, enter your topic and keywords, and get professional content instantly."
+      },
+      {
+        "type": "heading",
+        "text": "2. AI Resume Generator"
+      },
+      {
+        "type": "paragraph",
+        "text": "Job hunting is stressful enough without spending hours formatting your resume. AI resume generators take your experience, skills and job role and produce a polished, ATS-friendly resume automatically. This alone can save you hours per application."
+      },
+      {
+        "type": "heading",
+        "text": "3. AI Cover Letter Generator"
+      },
+      {
+        "type": "paragraph",
+        "text": "A great cover letter can be the difference between getting an interview and being ignored. AI cover letter tools personalize your letter for each job, matching your skills to the role requirements and writing in a professional tone."
+      },
+      {
+        "type": "heading",
+        "text": "4. AI Interview Question Generator"
+      },
+      {
+        "type": "paragraph",
+        "text": "Preparation is everything in interviews. AI interview generators create role-specific questions for any experience level, helping you practice before the big day. You get behavioral, technical and situational questions all in one place."
+      },
+      {
+        "type": "heading",
+        "text": "How to Get Started"
+      },
+      {
+        "type": "paragraph",
+        "text": "All the tools mentioned above are available for free on AI Study Forge. No signup required. Just open the tool, fill in your details and click generate. The AI does the rest in seconds."
+      },
+      {
+        "type": "conclusion",
+        "text": "AI tools are no longer just for tech experts. In 2026, anyone with an internet connection can use powerful AI to work smarter, earn more and save time. Start with one tool today and see the difference it makes."
+      }
+    ]
+  },
+  {
+    "id": "how-to-write-cover-letter-ai",
+    "title": "How to Write a Job-Winning Cover Letter with AI",
+    "excerpt": "Learn how to use AI to craft professional, personalized cover letters that get you interviews faster — with real examples and tips.",
+    "category": "Career",
+    "emoji": "✍️",
+    "date": "May 28, 2026",
+    "readTime": "4 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A cover letter is your first impression on a potential employer. Most people either skip it or write a generic one. Here is how to use AI to write a cover letter that actually gets you hired."
+      },
+      {
+        "type": "heading",
+        "text": "Why Cover Letters Still Matter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many job seekers think cover letters are outdated. They are wrong. Studies show that 83% of hiring managers read cover letters and consider them important in the decision-making process. A strong cover letter sets you apart from candidates with the same qualifications."
+      },
+      {
+        "type": "heading",
+        "text": "What to Include in Your Cover Letter"
+      },
+      {
+        "type": "paragraph",
+        "text": "A great cover letter has four parts: a strong opening hook, a paragraph about your relevant experience, a paragraph showing your knowledge of the company, and a confident closing with a call to action. Each section should be specific to the job you are applying for."
+      },
+      {
+        "type": "heading",
+        "text": "Using AI to Write Your Cover Letter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our AI Cover Letter Generator takes your name, job position, company name, experience and skills and produces a complete, professional cover letter in seconds. You can choose from five tones: Professional, Creative, Formal, Modern or Confident. The AI writes the entire letter for you."
+      },
+      {
+        "type": "heading",
+        "text": "Tips to Customize Your AI Cover Letter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Always review and personalize the AI output. Add a specific detail about the company, mention a recent project or achievement, and adjust the tone to match the company culture. AI gives you a strong foundation — your personal touches make it memorable."
+      },
+      {
+        "type": "conclusion",
+        "text": "Writing cover letters no longer has to be painful. With AI, you can produce a professional, tailored letter in under two minutes. Try our free Cover Letter Generator today and land more interviews."
+      }
+    ]
+  },
+  {
+    "id": "top-online-earning-methods-ai-2026",
+    "title": "Top Online Earning Methods Using AI in 2026",
+    "excerpt": "Explore proven online income methods including freelancing, AI content creation, affiliate marketing and digital products.",
+    "category": "Earning Online",
+    "emoji": "💰",
+    "date": "May 22, 2026",
+    "readTime": "6 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Making money online has never been more accessible. AI tools have removed the technical barriers that once blocked beginners. Here are the top methods people are using in 2026 to earn online with AI."
+      },
+      {
+        "type": "heading",
+        "text": "1. AI-Powered Freelancing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Freelancing platforms like Fiverr and Upwork are full of demand for content writing, resume writing, cover letters and social media management. With AI tools, you can deliver high-quality work in a fraction of the time. Many freelancers are earning $500 to $3,000 per month using AI to handle multiple clients simultaneously."
+      },
+      {
+        "type": "heading",
+        "text": "2. AI Blogging"
+      },
+      {
+        "type": "paragraph",
+        "text": "Starting a blog in 2026 is easier than ever. Use AI to generate article ideas, write full blog posts, create meta descriptions and even suggest keywords. Monetize with Google AdSense, affiliate marketing or selling digital products. A blog with consistent AI-generated content can start earning within 3 to 6 months."
+      },
+      {
+        "type": "heading",
+        "text": "3. Selling AI-Generated Digital Products"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital products like resume templates, cover letter templates, social media caption packs and business name lists can be created with AI and sold on platforms like Etsy, Gumroad or your own website. Low effort to create, passive income once listed."
+      },
+      {
+        "type": "heading",
+        "text": "4. Affiliate Marketing with AI Content"
+      },
+      {
+        "type": "paragraph",
+        "text": "Affiliate marketing involves promoting other companies products and earning a commission. Use AI to write product reviews, comparison articles and recommendation posts. With SEO-optimized AI content, you can rank on Google and earn commissions while you sleep."
+      },
+      {
+        "type": "heading",
+        "text": "5. YouTube Scripts and Automation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Faceless YouTube channels are growing fast. Use AI to write scripts, generate voiceovers with text-to-speech tools and create simple animations or slideshows. Monetize with AdSense and affiliate links in the description."
+      },
+      {
+        "type": "conclusion",
+        "text": "AI has leveled the playing field. You do not need years of experience or a big budget to start earning online. Pick one method, use the free AI tools available on this site, and start building your income today."
+      }
+    ]
+  },
+  {
+    "id": "how-to-prepare-job-interview-ai",
+    "title": "How to Prepare for Any Job Interview Using AI",
+    "excerpt": "Use AI-generated interview questions to practice for any role, any level and any industry — and walk in with full confidence.",
+    "category": "Interview Prep",
+    "emoji": "🎤",
+    "date": "May 15, 2026",
+    "readTime": "5 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Job interviews are nerve-wracking. But preparation is the antidote to anxiety. AI interview question generators let you practice with realistic, role-specific questions before the big day. Here is how to use them effectively."
+      },
+      {
+        "type": "heading",
+        "text": "Why Most People Fail Interviews"
+      },
+      {
+        "type": "paragraph",
+        "text": "The most common reason candidates fail interviews is not lack of skill — it is lack of preparation. They have not practiced answering common questions out loud, they do not have structured answers ready, and they get caught off guard by situational or behavioral questions."
+      },
+      {
+        "type": "heading",
+        "text": "Types of Interview Questions You Will Face"
+      },
+      {
+        "type": "paragraph",
+        "text": "Modern interviews use four types of questions. Behavioral questions ask about past experiences. Technical questions test your hard skills. Situational questions present hypothetical scenarios. Cultural fit questions assess whether you match the company values. Our AI Interview Generator covers all four types."
+      },
+      {
+        "type": "heading",
+        "text": "How to Use the AI Interview Generator"
+      },
+      {
+        "type": "paragraph",
+        "text": "Enter your job role, experience level, industry and key skills. Select your question focus — Mixed, Technical, Behavioral or Situational. The AI generates 10 tailored questions in seconds. Each question is tagged by type so you know what kind of answer to prepare."
+      },
+      {
+        "type": "heading",
+        "text": "How to Practice Effectively"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not just read the questions — answer them out loud. Record yourself on your phone and watch it back. Use the STAR method for behavioral questions: Situation, Task, Action, Result. Practice until your answers feel natural, not memorized."
+      },
+      {
+        "type": "conclusion",
+        "text": "Preparation separates the candidates who get offers from those who do not. Use our free AI Interview Generator to practice with real questions for your exact role and walk into your next interview with full confidence."
+      }
+    ]
+  },
+  {
+    "id": "build-professional-resume-ai",
+    "title": "How to Build a Professional Resume That Gets Hired",
+    "excerpt": "Step-by-step guide to crafting a modern resume using AI — from formatting to keywords that pass applicant tracking systems.",
+    "category": "Career",
+    "emoji": "📄",
+    "date": "May 10, 2026",
+    "readTime": "5 min read",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Your resume has about 6 seconds to make an impression. Most resumes never even reach a human — they are filtered out by Applicant Tracking Systems first. Here is how to build a resume that passes ATS and impresses hiring managers."
+      },
+      {
+        "type": "heading",
+        "text": "What is an ATS and Why It Matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "An Applicant Tracking System is software used by employers to scan and filter resumes before a human sees them. Over 90% of large companies use ATS. If your resume does not contain the right keywords, it gets rejected automatically — no matter how qualified you are."
+      },
+      {
+        "type": "heading",
+        "text": "Key Elements of a Strong Resume"
+      },
+      {
+        "type": "paragraph",
+        "text": "A professional resume needs a clear header with contact information, a strong summary statement, a work experience section with measurable achievements, a skills section with relevant keywords, and education details. Keep it to one or two pages maximum."
+      },
+      {
+        "type": "heading",
+        "text": "Using AI to Build Your Resume"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our AI Resume Generator takes your personal details, work experience, skills and target job role and produces a complete, professionally formatted resume. The AI includes relevant keywords for your industry, writes strong bullet points for your experience and structures everything in a clean, modern format."
+      },
+      {
+        "type": "heading",
+        "text": "Common Resume Mistakes to Avoid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Avoid generic objective statements, spelling errors, including photos in countries where it is not standard, using tables or graphics that confuse ATS scanners, and listing job duties instead of achievements. Use numbers wherever possible — percentages, revenue figures, team sizes."
+      },
+      {
+        "type": "conclusion",
+        "text": "A great resume is your ticket to the interview. With our free AI Resume Generator, you can build a professional, ATS-optimized resume in minutes. Stop getting rejected before anyone reads your application and start getting callbacks."
+      }
+    ]
+  }
 ]
