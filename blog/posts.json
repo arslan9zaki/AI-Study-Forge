@@ -1,5 +1,88 @@
 [
  {
+  "id": "states-of-matter-o-level-gcse-complete-guide",
+  "title": "States of Matter: The Complete O Level & GCSE Guide",
+  "excerpt": "The full states of matter guide for O Level and GCSE Chemistry — kinetic particle theory, solids, liquids and gases, changes of state, heating curves, diffusion, gas pressure and the exam traps to avoid.",
+  "category": "Study Guides",
+  "emoji": "🧪",
+  "date": "December 8, 2026",
+  "readTime": "7 min read",
+  "content": [
+   {
+    "type": "intro",
+    "text": "States of matter is where Chemistry begins, and it appears on almost every O Level and GCSE paper. Everything in the topic comes back to one idea: matter is made of tiny particles, and how those particles move and hold together decides whether something is a solid, a liquid or a gas. This guide covers the whole topic the way the syllabus asks for it — kinetic particle theory, every change of state, heating and cooling curves, diffusion and gas pressure — plus the traps that cost students marks every year."
+   },
+   {
+    "type": "heading",
+    "text": "Kinetic Particle Theory — The One Idea Behind It All"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kinetic particle theory says that all matter is made of tiny particles — atoms or molecules — that are always moving. The particles have kinetic energy, and the hotter the substance, the faster they move. In a solid the particles are packed tightly in a fixed pattern, held by strong forces, and they only vibrate in place. In a liquid the particles are still close together but the forces are weaker, so they can slide past each other and the liquid flows. In a gas the particles are far apart, the forces between them are almost nothing, and they move freely in all directions at high speed. If you can describe the arrangement, the movement and the forces for each state, you can answer most questions in this topic."
+   },
+   {
+    "type": "heading",
+    "text": "Solids, Liquids and Gases Compared"
+   },
+   {
+    "type": "paragraph",
+    "text": "The three states differ in shape, volume and how easily they are compressed, and each difference follows from the particle model. A solid has a fixed shape and a fixed volume because its particles are locked in place, and it cannot be compressed because there is almost no space between the particles. A liquid has a fixed volume but takes the shape of its container, because its particles can flow while staying close together, and it is also very hard to compress. A gas has no fixed shape and no fixed volume: it spreads out to fill its container completely, and it is easy to compress because the particles are far apart with plenty of empty space. Density follows the same pattern — solids and liquids are much denser than gases, because their particles are packed far more closely together."
+   },
+   {
+    "type": "heading",
+    "text": "Changes of State — Melting, Boiling and the Rest"
+   },
+   {
+    "type": "paragraph",
+    "text": "A change of state is a physical change: the substance stays the same, only the arrangement and energy of its particles change. Melting is solid to liquid, freezing is liquid to solid, boiling and evaporation are liquid to gas, condensation is gas to liquid, and sublimation is solid straight to gas — dry ice and iodine are the classic examples. Melting and boiling happen at a fixed temperature for a pure substance, and that temperature is a property of the substance: water melts at 0 degrees Celsius and boils at 100 degrees Celsius at normal pressure. During a change of state the temperature stays constant, even though heating continues, because the energy is used to overcome the forces between particles rather than to raise the temperature."
+   },
+   {
+    "type": "heading",
+    "text": "Heating and Cooling Curves — Reading the Plateaus"
+   },
+   {
+    "type": "paragraph",
+    "text": "A heating curve plots temperature against time while a solid is heated steadily until it becomes a gas, and the cooling curve is the same graph in reverse. The curve rises, then goes flat, then rises again, then goes flat again. The flat parts — the plateaus — are the changes of state: the first plateau is melting, the second is boiling. On a plateau the temperature does not rise because the heat energy is breaking the bonds between particles. The temperature of the plateau tells you the melting point or the boiling point of the substance. A cooling curve shows the same plateaus in reverse, at freezing and condensing. If a curve has no plateau, the substance is not pure — impurities lower the melting point and raise the boiling point, and they make melting happen over a range of temperatures instead of at one sharp point."
+   },
+   {
+    "type": "heading",
+    "text": "Evaporation and Boiling — Not the Same Thing"
+   },
+   {
+    "type": "paragraph",
+    "text": "Students often mix up evaporation and boiling, and examiners love the difference. Boiling happens throughout the liquid at one fixed temperature — the boiling point — and bubbles of gas form inside the liquid. Evaporation happens only at the surface, at any temperature, and it is slower. Evaporation cools the liquid that is left behind, because the fastest-moving particles escape first and take their energy with them — which is why sweat cools your skin and why a puddle dries on a cool day. Evaporation is faster when the temperature is higher, the surface area is larger, and air is moving across the surface, for example on a windy day. Remember the pair: boiling is fast, throughout, at a fixed temperature; evaporation is slow, at the surface, at any temperature."
+   },
+   {
+    "type": "heading",
+    "text": "Diffusion — Particles on the Move"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diffusion is the movement of particles from a region of high concentration to a region of low concentration, until they are evenly spread out. It happens because particles are always moving and colliding. The classic demonstration is a drop of bromine gas spreading through a gas jar, or a drop of ink spreading through water — no stirring needed. Diffusion is fastest in gases, slower in liquids, and does not happen in solids, because the particles in a solid cannot move past each other. It is faster at higher temperatures, because the particles have more kinetic energy, and faster for lighter particles: hydrogen diffuses faster than oxygen because its particles are lighter and move faster at the same temperature. The smell of perfume spreading across a room is diffusion in action."
+   },
+   {
+    "type": "heading",
+    "text": "Gas Pressure — Collisions with the Walls"
+   },
+   {
+    "type": "paragraph",
+    "text": "The pressure of a gas comes from its particles colliding with the walls of the container. Each collision pushes on the wall, and billions of collisions add up to a steady pressure. If you squeeze a gas into a smaller volume, the particles hit the walls more often and the pressure rises. If you heat a gas in a fixed volume, the particles move faster and hit the walls harder and more often, so the pressure rises again. This is why a sealed can must not be heated and why a bicycle tyre feels harder on a hot day. The same idea explains why the pressure falls when the temperature falls. In the exam, always explain pressure in terms of collisions: more collisions, or harder collisions, means more pressure."
+   },
+   {
+    "type": "heading",
+    "text": "Exam Traps to Avoid"
+   },
+   {
+    "type": "paragraph",
+    "text": "Four confusions lose marks year after year. First, melting and boiling points: for a pure substance they are fixed temperatures, and during melting or boiling the temperature stays constant — the graph is flat, not rising. Second, evaporation and boiling: evaporation is at the surface at any temperature, boiling is throughout the liquid at the boiling point. Third, the particles themselves do not change size when a substance is heated — they move faster and spread further apart; the particles do not get bigger. Fourth, diffusion in solids: it effectively does not happen, because the particles only vibrate and cannot move past each other. If you can state each difference in one sentence, the two-mark comparison questions are yours."
+   },
+   {
+    "type": "conclusion",
+    "text": "States of matter is the foundation of the whole Chemistry syllabus — the particle model you learn here explains bonding, rates of reaction, acids, and the gas tests you will meet later. Master the three states, the changes between them, the plateaus on heating curves, diffusion and gas pressure, and you have a set of guaranteed marks on every paper. Want to test yourself on it? Open the AI Study Forge app and generate MCQs and a practice test on states of matter for your standard — Grade 9, O Level, GCSE or A Level."
+   }
+  ]
+ },
+ {
   "id": "cell-structure-organisation-o-level-gcse-guide",
   "title": "Cell Structure and Organisation: The Complete O Level & GCSE Guide",
   "excerpt": "The full cell structure guide for O Level and GCSE Biology — animal and plant cells, every organelle's job, levels of organisation, specialised cells, magnification and the exam traps to avoid.",
