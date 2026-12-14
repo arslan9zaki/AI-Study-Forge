@@ -35,7 +35,7 @@ def related(post):
     cards = []
     for p in [q for q in posts if q["id"] != post["id"]][:3]:
         cards.append(
-            f'<a class="related-card" href="{p["id"]}.html" style="text-decoration:none">'
+            f'<a class="related-card" href="{p["id"]}" style="text-decoration:none">'
             f'<span class="r-emoji">{esc(p["emoji"])}</span>'
             f'<div class="r-tag">{esc(p["category"])}</div><h4>{esc(p["title"])}</h4></a>')
     return ('<div class="related-section"><h3>Related Articles</h3>'
@@ -46,7 +46,7 @@ template = re.sub(r"function renderBlock.*?</script>", "</script>", template, fl
 assert "posts.json" not in template and "fetch(" not in template
 
 for post in posts:
-    url = f"{BASE}/blog/{post['id']}.html"
+    url = f"{BASE}/blog/{post['id']}"
     try:
         iso = datetime.strptime(post["date"], "%B %d, %Y").date().isoformat()
     except ValueError:
@@ -92,6 +92,7 @@ for post in posts:
     page = re.sub(r'<div class="article-wrap" id="articleWrap">.*?</div>\s*\n\s*<footer>',
                   f'<div class="article-wrap" id="articleWrap">{article}</div>\n\n<footer>',
                   page, flags=re.S)
+    page = page.replace("</body>", '<script src="../chat-widget.js" defer></script>\n</body>') if "chat-widget" not in page else page
     assert post["title"] in page and "Loading article" not in page
     (ROOT / "blog" / f"{post['id']}.html").write_text(page, encoding="utf-8")
     print("wrote blog/%s.html (%d bytes)" % (post["id"], len(page.encode())))
@@ -100,7 +101,7 @@ for post in posts:
 idx = ROOT / "blog/index.html"
 s = idx.read_text(encoding="utf-8")
 s2 = s.replace("window.location.href = `post.html?id=${id}`;",
-               "window.location.href = `${id}.html`;")
+               "window.location.href = `${id}`;")
 assert s2 != s
 idx.write_text(s2, encoding="utf-8")
 print("blog/index.html cards now link to static pages")
@@ -108,7 +109,7 @@ print("blog/index.html cards now link to static pages")
 # Sitemap: post.html?id=X -> X.html
 sm = ROOT / "sitemap.xml"
 s = sm.read_text(encoding="utf-8")
-s2 = re.sub(r"/blog/post\.html\?id=([a-z0-9\-]+)", r"/blog/\1.html", s)
+s2 = re.sub(r"/blog/post\.html\?id=([a-z0-9\-]+)", r"/blog/\1", s)
 assert "post.html?id=" not in s2
 sm.write_text(s2, encoding="utf-8")
 print("sitemap.xml post URLs now static:", s2.count("/blog/"), "blog URLs")
