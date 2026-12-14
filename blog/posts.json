@@ -1,5 +1,96 @@
 [
   {
+    "category": "Study Guides",
+    "content": [
+      {
+        "text": "Acids, bases and salts is one of the highest-yield topics in O Level and GCSE Chemistry. It connects the pH scale to neutralisation, salt preparation and titration, and examiners return to it every year because it tests whether you can choose a method, not just recall a definition. This guide covers the whole topic the way the syllabus asks for it: what acids and bases are, strong versus weak, the reactions of acids, how to prepare soluble and insoluble salts, titration step by step, and the wording traps that cost students marks.",
+        "type": "intro"
+      },
+      {
+        "text": "What Are Acids and Bases?",
+        "type": "heading"
+      },
+      {
+        "text": "An acid is a substance that produces hydrogen ions, H+, when dissolved in water. Hydrochloric acid, sulfuric acid and nitric acid are the three acids you will meet most often, and their formulae tell you the salt they form: hydrochloric acid forms chlorides, sulfuric acid forms sulfates and nitric acid forms nitrates. A base is a substance that neutralises an acid, producing a salt and water only. Metal oxides and metal hydroxides are bases. An alkali is a base that dissolves in water, producing hydroxide ions, OH-, in solution. Sodium hydroxide, potassium hydroxide and calcium hydroxide are alkalis; copper(II) oxide is a base but not an alkali because it does not dissolve. That distinction — all alkalis are bases, but not all bases are alkalis — is a favourite one-mark question.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The pH Scale and Indicators",
+        "type": "heading"
+      },
+      {
+        "text": "The pH scale runs from 0 to 14. Solutions with pH below 7 are acidic, pH 7 is neutral, and pH above 7 is alkaline. The further from 7, the stronger the acidity or alkalinity: pH 1 is strongly acidic, pH 6 is weakly acidic, pH 14 is strongly alkaline. Universal indicator shows a range of colours across the scale — red in strong acid, orange and yellow in weak acid, green at neutral, blue in weak alkali and purple in strong alkali — so it can estimate pH. Litmus is simpler: it turns red in acid and blue in alkali, but it cannot tell you how strong the acid or alkali is. For accurate pH values, scientists use a pH meter or pH probe, which gives a numerical reading. In exam answers, always link the colour to the pH range rather than just naming a colour.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Strong and Weak Acids — Concentration Is Not Strength",
+        "type": "heading"
+      },
+      {
+        "text": "A strong acid ionises completely in water: every acid molecule splits into ions. Hydrochloric, sulfuric and nitric acids are strong. A weak acid ionises only partially: most molecules stay intact, and only a small fraction produce H+ ions. Ethanoic acid (vinegar) and citric acid are weak. Strength is about the fraction of molecules that ionise. Concentration is different: it is about how much acid is dissolved in a given volume of solution. A concentrated weak acid can contain more acid molecules than a dilute strong acid, so never use the words interchangeably. At the same concentration, a strong acid has a lower pH, conducts electricity better (more ions) and reacts faster with metals and carbonates than a weak acid, because it has a higher concentration of H+ ions. Those three comparisons — pH, conductivity and rate — are the standard way examiners ask you to prove you understand the difference.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Neutralisation",
+        "type": "heading"
+      },
+      {
+        "text": "Neutralisation is the reaction between an acid and a base or alkali to form a salt and water. The ionic equation is always the same: H+ + OH- → H2O. The other ions present simply stay in solution and become the salt when the water is removed. Neutralisation is why farmers add calcium hydroxide (slaked lime) to acidic soil, why antacid tablets containing magnesium hydroxide relieve excess stomach acid, and why acidic factory waste is treated with alkali before release. If a carbonate or hydrogencarbonate is used instead of an oxide or hydroxide, carbon dioxide is produced as well as the salt and water — that extra product is the detail examiners check for.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The Reactions of Acids",
+        "type": "heading"
+      },
+      {
+        "text": "Acids react in four predictable patterns, and learning the general equations earns marks across the whole paper. Acid + metal → salt + hydrogen, for metals above hydrogen in the reactivity series; the test for hydrogen is a lighted splint giving a squeaky pop. Acid + metal oxide → salt + water. Acid + metal hydroxide → salt + water. Acid + metal carbonate → salt + water + carbon dioxide; the test for carbon dioxide is limewater turning milky. For example, zinc + sulfuric acid → zinc sulfate + hydrogen, and calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide. Name the salt from the metal and the acid: the metal gives the first word, the acid gives the second — chloride from hydrochloric, sulfate from sulfuric, nitrate from nitric.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Preparing a Soluble Salt — Choosing the Method",
+        "type": "heading"
+      },
+      {
+        "text": "The method depends on whether the starting base dissolves. For salts of sodium, potassium and ammonium — whose compounds are all soluble — use titration: add acid from a burette to a measured volume of alkali containing indicator until the colour just changes, note the volume, then repeat without indicator, evaporate some water and leave the solution to crystallise. For other soluble salts, add excess insoluble base, metal oxide or carbonate to warm acid until no more reacts, filter off the unreacted solid, then evaporate and crystallise. Using excess solid is the key idea: it guarantees all the acid has reacted, and the leftover solid is easy to remove by filtration. Crystals are dried between filter papers, not heated strongly, because many hydrated crystals lose their water of crystallisation or decompose if overheated. If a question asks for pure, dry crystals, your answer must mention filtration, crystallisation and drying between filter papers — all three steps carry marks.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Preparing an Insoluble Salt — Precipitation",
+        "type": "heading"
+      },
+      {
+        "text": "Insoluble salts are made by precipitation: mix two soluble solutions, one containing the positive ion and one containing the negative ion of the salt you want. To make barium sulfate, for example, mix barium chloride solution with sodium sulfate solution; a white precipitate of barium sulfate forms immediately. Then filter to collect the precipitate, wash it with distilled water to remove soluble impurities clinging to it, and dry it between filter papers. Wash and dry are separate marking points — do not merge them. You need the solubility rules to choose your starting solutions: all nitrates are soluble; most chlorides are soluble except silver and lead(II) chloride; most sulfates are soluble except barium, calcium and lead(II) sulfate; carbonates and hydroxides are insoluble except those of sodium, potassium and ammonium.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Titration, Step by Step",
+        "type": "heading"
+      },
+      {
+        "text": "In a titration, a pipette measures an exact volume of alkali into a conical flask, a few drops of indicator are added, and acid is run in from a burette, swirling the flask, until the indicator just changes colour — the end point. Near the end point, acid is added drop by drop so the end point is not overshot. The titration is repeated until at least two results agree within 0.10 cm3 (concordant results), and the mean of the concordant titres is used in calculations. Rinse the burette with the acid and the pipette with the alkali before starting, but rinse the conical flask only with distilled water — rinsing it with alkali would add extra alkali and spoil the result. Read the burette at eye level from the bottom of the meniscus. These practical details are where titration marks are won and lost, so learn them as a checklist.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Exam Traps to Avoid",
+        "type": "heading"
+      },
+      {
+        "text": "Five traps appear again and again. First, calling every base an alkali — only soluble bases are alkalis. Second, confusing strong with concentrated. Third, forgetting carbon dioxide when a carbonate reacts with acid. Fourth, suggesting titration for a salt whose base is insoluble, or the excess-solid method for sodium, potassium or ammonium salts. Fifth, evaporating a salt solution to complete dryness instead of crystallising — that gives a powder, often impure or decomposed, not crystals. Avoid those five, write the general equations before the specific ones, and this topic becomes a reliable source of marks instead of a gamble.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Acids produce H+ ions, alkalis produce OH- ions, and neutralisation joins them to make water and a salt. If you can read the pH scale, separate strength from concentration, write the four acid reactions, and choose between titration, excess solid and precipitation for making a salt, you have the whole topic. Practise by generating MCQs on acids and bases for your level, then test yourself with past-paper-style questions until choosing the right method feels automatic.",
+        "type": "conclusion"
+      }
+    ],
+    "date": "December 13, 2026",
+    "emoji": "🧪",
+    "excerpt": "The full acids, bases and salts guide for O Level and GCSE Chemistry — the pH scale, strong and weak acids, neutralisation, the reactions of acids, choosing the right method to prepare a salt, titration, and the exam traps to avoid.",
+    "id": "acids-bases-and-salts-o-level-gcse-complete-guide",
+    "readTime": "8 min read",
+    "title": "Acids, Bases and Salts: The Complete O Level & GCSE Guide"
+  },
+  {
     "id": "enzymes-o-level-gcse-complete-guide",
     "title": "Enzymes: The Complete O Level & GCSE Guide",
     "excerpt": "The full enzymes guide for O Level and GCSE Biology — what enzymes are, the active site and the lock-and-key and induced-fit models, specificity, the effects of temperature and pH, the digestive enzymes, uses in industry and the home, and the exam traps to avoid.",
